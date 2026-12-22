@@ -1,0 +1,67 @@
+import json
+import threading
+from http.server import BaseHTTPRequestHandler, HTTPServer
+
+import pytest
+
+import gemini
+
+BIEN = {"candidates": [{"finishReason": "STOP", "content": {"parts": [{"text": '{"ok": 1}'}]}}]}
+CORTADA = {"candidates": [{"finishReason": "MAX_TOKENS", "content": {"parts": [{"text": '{"o'}]}}]}
+
+
+@pytest.fixture
+def servidor():
+    """Servidor local de verdad que contesta como lo haría Gemini."""
+    respuestas, recibidas = [], []
+
+    class Manejador(BaseHTTPRequestHandler):
+        def do_POST(self):
+            self.rfile.read(int(self.headers["Content-Length"]))
+            recibidas.append((self.path, self.headers["x-goog-api-key"]))
+            codigo, cuerpo = respuestas.pop(0)
+            self.send_response(codigo)
+            self.end_headers()
+            self.wfile.write(json.dumps(cuerpo).encode())
+
+        def log_message(self, *_):
+            """Sin ruido en las pruebas."""
+
+    web = HTTPServer(("127.0.0.1", 0), Manejador)
+    threading.Thread(target=web.serve_forever, daemon=True).start()
+    yield f"http://127.0.0.1:{web.server_port}", respuestas, recibidas
+    web.shutdown()
+    web.server_close()
+
+
+def cliente(url):
+    return gemini.Gemini("clave-de-prueba", url=url, modelos=("uno", "dos"), pausa=0)
+
+
+def test_devuelve_el_json_y_manda_la_clave_en_la_cabecera(servidor):
+    url, respuestas, recibidas = servidor
+    respuestas.append((200, BIEN))
+    assert cliente(url).preguntar("rol", "tarea", {}) == {"ok": 1}
+    ruta, clave = recibidas[0]
+    assert clave == "clave-de-prueba" and "clave" not in ruta
+
+
+@pytest.mark.parametrize("fallo", [(429, {}), (404, {}), (503, {}), (200, CORTADA), (200, {})])
+def test_si_un_modelo_falla_prueba_con_el_siguiente(servidor, fallo):
+    url, respuestas, recibidas = servidor
+    respuestas.extend([fallo, (200, BIEN)])
+    assert cliente(url).preguntar("rol", "tarea", {}) == {"ok": 1}
+    assert "dos" in recibidas[1][0]
+
+
+def test_si_todo_falla_avisa_sin_ensenar_la_clave(servidor):
+    url, respuestas, _ = servidor
+    respuestas.extend([(400, {"error": "clave-de-prueba"})] * 4)
+    with pytest.raises(gemini.GeminiNoDisponible) as error:
+        cliente(url).preguntar("rol", "tarea", {})
+    assert "clave-de-prueba" not in str(error.value)
+
+
+def test_sin_clave_se_detiene_al_principio():
+    with pytest.raises(gemini.GeminiNoDisponible):
+        gemini.Gemini("")

@@ -1,0 +1,62 @@
+# EL RELOJ DEL LUNES: crea el episodio y lo publica.
+name: Episodio del lunes
+
+on:
+  schedule:
+    # Hora de España, con cambio de verano e invierno incluido.
+    # GitHub suele retrasarse, por eso empieza antes de las 6:30.
+    - cron: "17 4 * * 1"
+      timezone: "Europe/Madrid"
+    # Segundo intento: si el primero salió bien, no repite el episodio.
+    - cron: "17 5 * * 1"
+      timezone: "Europe/Madrid"
+  # Botón "Run workflow" para crear un episodio a mano.
+  workflow_dispatch:
+
+concurrency:
+  group: podcast
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  crear:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Crear el episodio
+        run: python orquestador.py
+        env:
+          # La clave solo existe en este paso y nunca se escribe en pantalla.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EVENTO: ${{ github.event_name }}
+          PYTHONUNBUFFERED: "1"
+      - name: Guardar el episodio en el repositorio
+        run: bash guardar.sh "Publica el episodio de la semana"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: publico
+
+  publicar:
+    needs: crear
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5

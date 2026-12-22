@@ -1,0 +1,194 @@
+# LISTA DE FUENTES PERMITIDAS
+# El programa solo puede usar noticias que vengan de estas direcciones.
+#
+#   tipo = "oficial"  -> institución que publica sus propios datos o decisiones.
+#   tipo = "medio"    -> periódico, radio, televisión o agencia.
+#   grupo             -> la empresa dueña. Dos medios del mismo grupo cuentan como UNA fuente.
+#
+# Regla: un tema entra en el episodio si tiene una fuente oficial
+# o al menos dos medios de grupos distintos.
+
+# ---------- MUNDO ----------
+[[fuente]]
+bloque = "mundo"
+nombre = "Naciones Unidas"
+grupo = "ONU"
+tipo = "oficial"
+url = "https://news.un.org/feed/subscribe/es/news/all/rss.xml"
+
+[[fuente]]
+bloque = "mundo"
+nombre = "Consejo de la Unión Europea"
+grupo = "UE"
+tipo = "oficial"
+url = "https://www.consilium.europa.eu/es/rss/pressreleases.ashx"
+
+[[fuente]]
+bloque = "mundo"
+nombre = "Banco Central Europeo"
+grupo = "BCE"
+tipo = "oficial"
+url = "https://www.ecb.europa.eu/rss/press.html"
+
+[[fuente]]
+bloque = "mundo"
+nombre = "Reserva Federal de Estados Unidos"
+grupo = "Fed"
+tipo = "oficial"
+url = "https://www.federalreserve.gov/feeds/press_all.xml"
+
+[[fuente]]
+bloque = "mundo"
+nombre = "Organización Mundial del Comercio"
+grupo = "OMC"
+tipo = "oficial"
+url = "https://www.wto.org/library/rss/latest_news_e.xml"
+
+[[fuente]]
+bloque = "mundo"
+nombre = "BBC News"
+grupo = "BBC"
+tipo = "medio"
+url = "https://feeds.bbci.co.uk/news/world/rss.xml"
+
+[[fuente]]
+bloque = "mundo"
+nombre = "The Guardian"
+grupo = "Guardian Media Group"
+tipo = "medio"
+url = "https://www.theguardian.com/world/rss"
+
+[[fuente]]
+bloque = "mundo"
+nombre = "Deutsche Welle"
+grupo = "DW"
+tipo = "medio"
+url = "https://rss.dw.com/xml/rss-sp-all"
+
+[[fuente]]
+bloque = "mundo"
+nombre = "France 24"
+grupo = "France Médias Monde"
+tipo = "medio"
+url = "https://www.france24.com/es/rss"
+
+[[fuente]]
+bloque = "mundo"
+nombre = "El País Internacional"
+grupo = "PRISA"
+tipo = "medio"
+url = "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada"
+
+# ---------- MÉXICO ----------
+[[fuente]]
+bloque = "mexico"
+nombre = "INEGI"
+grupo = "INEGI"
+tipo = "oficial"
+url = "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=4,0"
+
+[[fuente]]
+bloque = "mexico"
+nombre = "El País México"
+grupo = "PRISA"
+tipo = "medio"
+url = "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/mexico/portada"
+
+[[fuente]]
+bloque = "mexico"
+nombre = "El Financiero"
+grupo = "El Financiero"
+tipo = "medio"
+url = "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml"
+
+[[fuente]]
+bloque = "mexico"
+nombre = "El Economista"
+grupo = "El Economista"
+tipo = "medio"
+url = "https://www.eleconomista.com.mx/rss/ultimas-noticias"
+
+[[fuente]]
+bloque = "mexico"
+nombre = "El Universal"
+grupo = "El Universal"
+tipo = "medio"
+url = "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml"
+
+[[fuente]]
+bloque = "mexico"
+nombre = "La Jornada"
+grupo = "La Jornada"
+tipo = "medio"
+url = "https://www.jornada.com.mx/rss/edicion.xml"
+
+[[fuente]]
+bloque = "mexico"
+nombre = "Expansión México"
+grupo = "Expansión México"
+tipo = "medio"
+url = "https://expansion.mx/rss"
+
+# ---------- ESPAÑA ----------
+[[fuente]]
+bloque = "espana"
+nombre = "La Moncloa"
+grupo = "Gobierno de España"
+tipo = "oficial"
+url = "https://www.lamoncloa.gob.es/Paginas/rss.aspx"
+
+[[fuente]]
+bloque = "espana"
+nombre = "Banco de España"
+grupo = "Banco de España"
+tipo = "oficial"
+url = "https://www.bde.es/wbe/es/inicio/rss/rss-noticias/"
+
+[[fuente]]
+bloque = "espana"
+nombre = "El País España"
+grupo = "PRISA"
+tipo = "medio"
+url = "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada"
+
+[[fuente]]
+bloque = "espana"
+nombre = "El País Economía"
+grupo = "PRISA"
+tipo = "medio"
+url = "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada"
+
+[[fuente]]
+bloque = "espana"
+nombre = "Europa Press Nacional"
+grupo = "Europa Press"
+tipo = "medio"
+url = "https://www.europapress.es/rss/rss.aspx?ch=00066"
+
+[[fuente]]
+bloque = "espana"
+nombre = "Europa Press Economía"
+grupo = "Europa Press"
+tipo = "medio"
+url = "https://www.europapress.es/rss/rss.aspx?ch=00136"
+
+[[fuente]]
+bloque = "espana"
+nombre = "La Vanguardia"
+grupo = "Grupo Godó"
+tipo = "medio"
+url = "https://www.lavanguardia.com/rss/home.xml"
+
+[[fuente]]
+bloque = "espana"
+nombre = "El Mundo"
+grupo = "Unidad Editorial"
+tipo = "medio"
+url = "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"
+
+[[fuente]]
+bloque = "espana"
+nombre = "Expansión"
+grupo = "Unidad Editorial"
+tipo = "medio"
+url = "https://e00-expansion.uecdn.es/rss/economia.xml"
