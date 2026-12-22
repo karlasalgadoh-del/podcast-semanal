@@ -8,15 +8,21 @@ import requests
 
 URL = "https://generativelanguage.googleapis.com"
 # Si el primer modelo está ocupado o deja de existir, se prueba con el siguiente.
+# Todos estos tienen plan gratuito; van de mejor a más sencillo.
 MODELOS = (
     "gemini-3.8-flash",
-    "gemini-flash-latest",
+    "gemini-4-hydrogen",
+    "gemini-3.6-flash",
     "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-flash-latest",
     "gemini-flash-lite-latest",
 )
 # El plan gratuito permite pocas preguntas por minuto: se espera entre una y otra.
 PAUSA = 15
-VUELTAS = 2
+PAUSA_FALLO = 3
+# Google se satura a ratos. Si fallan todos los modelos, se espera cada vez más (segundos).
+ESPERAS = (0, 60, 180, 300, 480, 600)
 
 Respuesta = dict[str, Any]
 
@@ -61,21 +67,31 @@ class Gemini:
         clave: str,
         url: str = URL,
         modelos: tuple[str, ...] = MODELOS,
-        pausa: float = PAUSA,
+        esperas: tuple[int, ...] = ESPERAS,
     ) -> None:
         if not clave:
             raise GeminiNoDisponible("Falta el secreto GEMINI_API_KEY en GitHub.")
         self._cabecera = {"x-goog-api-key": clave}
-        self._url, self._modelos, self._pausa = url, modelos, pausa
+        self._url, self._modelos, self._esperas = url, modelos, esperas
 
     def preguntar(self, instrucciones: str, tarea: str, esquema: Respuesta) -> Respuesta:
         cuerpo = _cuerpo(instrucciones, tarea, esquema)
-        for modelo in self._modelos * VUELTAS:
-            respuesta = self._intentar(modelo, cuerpo)
-            time.sleep(self._pausa)
+        for espera in self._esperas:
+            time.sleep(espera)
+            respuesta = self._ronda(cuerpo)
             if respuesta is not None:
                 return respuesta
         raise GeminiNoDisponible("Ningún modelo de Gemini respondió. Mira los avisos anteriores.")
+
+    def _ronda(self, cuerpo: Respuesta) -> Respuesta | None:
+        """Prueba los modelos uno a uno hasta que alguno contesta bien."""
+        for modelo in self._modelos:
+            respuesta = self._intentar(modelo, cuerpo)
+            if respuesta is not None:
+                time.sleep(PAUSA)
+                return respuesta
+            time.sleep(PAUSA_FALLO)
+        return None
 
     def _intentar(self, modelo: str, cuerpo: Respuesta) -> Respuesta | None:
         """Una pregunta a un modelo. Nunca escribe la clave ni el detalle del error."""

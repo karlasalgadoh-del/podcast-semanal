@@ -34,8 +34,14 @@ def servidor():
     web.server_close()
 
 
+@pytest.fixture(autouse=True)
+def sin_pausas(monkeypatch):
+    monkeypatch.setattr(gemini, "PAUSA", 0)
+    monkeypatch.setattr(gemini, "PAUSA_FALLO", 0)
+
+
 def cliente(url):
-    return gemini.Gemini("clave-de-prueba", url=url, modelos=("uno", "dos"), pausa=0)
+    return gemini.Gemini("clave-de-prueba", url=url, modelos=("uno", "dos"), esperas=(0, 0, 0))
 
 
 def test_devuelve_el_json_y_manda_la_clave_en_la_cabecera(servidor):
@@ -54,9 +60,20 @@ def test_si_un_modelo_falla_prueba_con_el_siguiente(servidor, fallo):
     assert "dos" in recibidas[1][0]
 
 
+def test_si_google_esta_saturado_insiste_en_rondas_posteriores(servidor):
+    url, respuestas, recibidas = servidor
+    respuestas.extend([(503, {})] * 4 + [(200, BIEN)])
+    assert cliente(url).preguntar("rol", "tarea", {}) == {"ok": 1}
+    assert len(recibidas) == 5
+
+
+def test_la_paciencia_total_deja_margen_para_las_seis_y_media():
+    assert 20 * 60 <= sum(gemini.ESPERAS) <= 45 * 60
+
+
 def test_si_todo_falla_avisa_sin_ensenar_la_clave(servidor):
     url, respuestas, _ = servidor
-    respuestas.extend([(400, {"error": "clave-de-prueba"})] * 4)
+    respuestas.extend([(400, {"error": "clave-de-prueba"})] * 6)
     with pytest.raises(gemini.GeminiNoDisponible) as error:
         cliente(url).preguntar("rol", "tarea", {})
     assert "clave-de-prueba" not in str(error.value)
