@@ -1,0 +1,464 @@
+[
+ {
+  "fecha": "2026-12-22",
+  "titulo": "2026-12-22: carta de Buffett de 2024, mundo, México y España",
+  "carta": 2024,
+  "archivo": "2026-12-22.mp3",
+  "bytes": 6818544,
+  "segundos": 1136,
+  "fuentes": [
+   {
+    "nombre": "Carta de Warren Buffett del ejercicio 2024",
+    "url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf"
+   },
+   {
+    "nombre": "BBC News: US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nombre": "The Guardian: US Senate passes export-control bill amid Nvidia concerns",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+   },
+   {
+    "nombre": "El País Internacional: La UE ve amenazada su soberanía económica con la ley estadounidense que restringe las exportaciones a China",
+    "url": "https://elpais.com/internacional/2026-12-22/la-ue-ve-amenazada-su-soberania-economica-con-la-ley-estadounidense-que-restringe-las-exportaciones-a-china.html"
+   },
+   {
+    "nombre": "Deutsche Welle: EE. UU. endurece los controles sobre la exportación de chips a China",
+    "url": "https://www.dw.com/es/ee-uu-endurece-los-controles-sobre-la-exportación-de-chips-a-china/a-80275046?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "El País Internacional: El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo de Nvidia",
+    "url": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html"
+   },
+   {
+    "nombre": "The Guardian: US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates"
+   },
+   {
+    "nombre": "France 24: Catherine Pollard: una guyanesa recomendada como secretaria general interina por el Consejo de Seguridad de la ONU",
+    "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261221-catherine-pollard-una-guyanesa-recomendada-como-secretaria-general-interina-por-el-consejo-de-seguridad-de-la-onu"
+   },
+   {
+    "nombre": "El País Internacional: La ONU elige a la guyanesa Catherine Pollard como líder interina durante dos meses ante el bloqueo de las potencias",
+    "url": "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html"
+   },
+   {
+    "nombre": "France 24: ¿Qué ha impedido alcanzar un consenso en la ONU para elegir al sucesor de António Guterres?",
+    "url": "https://www.france24.com/es/video/20261222-qu%C3%A9-ha-impedido-alcanzar-un-consenso-en-la-onu-para-elegir-al-sucesor-de-ant%C3%B3nio-guterres"
+   },
+   {
+    "nombre": "The Guardian: UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+    "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+   },
+   {
+    "nombre": "El País Internacional: Catherine Pollard, una funcionaria con pedigrí para superar la crisis de la ONU",
+    "url": "https://elpais.com/internacional/2026-12-21/catherine-pollard-una-funcionaria-con-pedigri-para-superar-la-crisis-de-la-onu.html"
+   },
+   {
+    "nombre": "El País Internacional: Trump y el primer ministro israelí Eisenkot hablarán de Gaza y la guerra de Irán en su reunión en Florida",
+    "url": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html"
+   },
+   {
+    "nombre": "France 24: Eisenkot va a su primer cara a cara con Trump mientras Netanyahu lo acusa de frenar un ataque a Irán",
+    "url": "https://www.france24.com/es/medio-oriente/20261221-eisenkot-va-a-su-primer-cara-a-cara-con-trump-mientras-netanyahu-lo-acusa-de-frenar-un-ataque-a-ir%C3%A1n"
+   },
+   {
+    "nombre": "The Guardian: New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
+    "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting"
+   },
+   {
+    "nombre": "Naciones Unidas: Los crímenes contra los cascos azules siguen quedando impunes en gran medida",
+    "url": "https://news.un.org/feed/view/es/story/2026/12/1542311"
+   },
+   {
+    "nombre": "Naciones Unidas: Golán sirio: la muerte de cuatro cascos azules reaviva las tensiones por la presencia militar israelí",
+    "url": "https://news.un.org/feed/view/es/story/2026/12/1542310"
+   },
+   {
+    "nombre": "Naciones Unidas: Venezuela, Altos del Golán, Palestina, Ecuador… Las noticias del jueves",
+    "url": "https://news.un.org/feed/view/es/story/2026/12/1542308"
+   },
+   {
+    "nombre": "Naciones Unidas: Dos cascos azules mueren en un ataque israelí contra una posición de la ONU en los Altos del Golán",
+    "url": "https://news.un.org/feed/view/es/story/2026/12/1542307"
+   },
+   {
+    "nombre": "Consejo de la Unión Europea: Ampliación: la UE y Albania cierran provisionalmente las negociaciones sobre las redes transeuropeas",
+    "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/"
+   },
+   {
+    "nombre": "Consejo de la Unión Europea: Ampliación: la UE y Moldavia abren negociaciones sobre los dos grupos temáticos restantes",
+    "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/18/enlargement-eu-and-moldova-open-negotiations-on-two-remaining-clusters/"
+   },
+   {
+    "nombre": "Consejo de la Unión Europea: Ampliación: la UE abre las negociaciones de adhesión con Ucrania sobre los dos grupos temáticos restantes",
+    "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/"
+   },
+   {
+    "nombre": "Consejo de la Unión Europea: Media advisory - Accession conferences with Ukraine, Republic of Moldova and Albania of 18 December 2026",
+    "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026/"
+   },
+   {
+    "nombre": "Consejo de la Unión Europea: Conclusiones del Consejo Europeo, 16 de diciembre de 2026",
+    "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/16/european-council-conclusions-16-december-2026/"
+   },
+   {
+    "nombre": "El Economista: SRE exige investigación tras muerte de mexicano bajo custodia del ICE en Tennessee",
+    "url": "https://www.eleconomista.com.mx/internacionales/sre-exige-investigacion-muerte-mexicano-custodia-ice-tennessee-20261221-850124.html"
+   },
+   {
+    "nombre": "La Jornada: Muere paisano bajo custodia del ICE; exige México investigación profunda",
+    "url": "https://www.jornada.com.mx/2026/12/22/politica/004n1pol?partner=rss"
+   },
+   {
+    "nombre": "El Economista: SRE expresa indignación y exige investigar muerte de mexicano bajo custodia del ICE",
+    "url": "https://www.eleconomista.com.mx/politica/sre-expresa-indignacion-exige-investigar-muerte-mexicano-custodia-ice-20261221-850186.html"
+   },
+   {
+    "nombre": "El Economista: Muere otro mexicano bajo custodia de ICE",
+    "url": "https://www.eleconomista.com.mx/internacionales/muere-mexicano-custodia-ice-20261221-850164.html"
+   },
+   {
+    "nombre": "El Universal: Cancillería expresa indignación por muerte de mexicano bajo custodia del ICE; pide investigación exhaustiva a EU",
+    "url": "https://www.eluniversal.com.mx/nacion/cancilleria-expresa-indignacion-por-muerte-de-mexicano-bajo-custodia-del-ice-pide-investigacion-exhaustiva-a-eu/"
+   },
+   {
+    "nombre": "El Universal: Muere otro mexicano bajo custodia del ICE en Tennessee; suman 18 en el segundo gobierno de Trump",
+    "url": "https://www.eluniversal.com.mx/mundo/muere-otro-mexicano-bajo-custodia-del-ice-en-tennessee-suman-18-en-el-segundo-gobierno-de-trump/"
+   },
+   {
+    "nombre": "La Jornada: Editorial: ICE: brutalidad incesante",
+    "url": "https://www.jornada.com.mx/2026/12/22/opinion/002a1edi?partner=rss"
+   },
+   {
+    "nombre": "La Jornada: Acusan al escritor Manelick de la Parra de abuso sexual",
+    "url": "https://www.jornada.com.mx/2026/12/22/cultura/a05n1cul?partner=rss"
+   },
+   {
+    "nombre": "El Universal: Caso Manelick de la Parra Vargas: Secretaría de las Mujeres pide investigar denuncias de violencia sexual; llama a buscar más posibles víctimas",
+    "url": "https://www.eluniversal.com.mx/nacion/caso-manelick-de-la-parra-secretaria-de-las-mujeres-pide-investigar-denuncias-de-violencia-sexual-llama-a-buscar-mas-posibles-victimas/"
+   },
+   {
+    "nombre": "El Financiero: Alondra de la Parra respalda a víctimas que señalaron a su papá por abuso sexual: ‘Merecen ser escuchadas’",
+    "url": "https://www.elfinanciero.com.mx/espectaculos/2026/12/21/alondra-de-la-parra-respalda-a-presuntas-victimas-que-senalaron-a-su-papa-por-abuso-sexual/"
+   },
+   {
+    "nombre": "El Universal: ¿Quién es Manelick de la Parra Vargas, escritor acusado de presunta pederastia?",
+    "url": "https://www.eluniversal.com.mx/espectaculos/quien-es-manelick-de-la-parra-vargas-escritor-acusado-de-presunta-pederastia/"
+   },
+   {
+    "nombre": "El Universal: Actriz y cineastas acusan a Manelick de la Parra Vargas de pederastia; relatan presuntos abusos sexuales durante su infancia",
+    "url": "https://www.eluniversal.com.mx/espectaculos/actriz-y-cineastas-acusan-a-manelyk-de-la-parra-de-pederastia/"
+   },
+   {
+    "nombre": "El País México: Una pesadilla compartida: tres mujeres acusan de pederastia al escritor Manelick de la Parra Vargas",
+    "url": "https://elpais.com/mexico/2026-12-21/una-pesadilla-compartida-tres-mujeres-acusan-de-pederastia-al-escritor-manelick-de-la-parra-vargas.html"
+   },
+   {
+    "nombre": "El Universal: Ximena Santaolalla se pronuncia tras testimonios contra Manelick de la Parra Vargas; “Se viene un tsunami”",
+    "url": "https://www.eluniversal.com.mx/espectaculos/ximena-santaolalla-se-pronuncia-tras-testimonios-contra-manelick-de-la-parra-vargas-se-viene-un-tsunami/"
+   },
+   {
+    "nombre": "El Universal: ”La voz la tienen las sobrevivientes”: Alondra de la Parra sobre las acusaciones hacia su padre Manelick de la Parra Vargas",
+    "url": "https://www.eluniversal.com.mx/cultura/la-voz-la-tienen-las-sobrevivientes-alondra-de-la-parra-sobre-las-acusaciones-hacia-su-padre-manelick-de-la-parra/"
+   },
+   {
+    "nombre": "El Universal: Katina Medina Mora comparte mensaje tras señalamientos contra Manelick de la Parra Vargas; “Hoy rompemos el pacto del silencio\"",
+    "url": "https://www.eluniversal.com.mx/espectaculos/katina-medina-mora-comparte-mensaje-tras-senalamientos-contra-manelick-de-la-parra-hoy-rompemos-el-pacto-del-silencio/"
+   },
+   {
+    "nombre": "El País México: El cine mexicano arropa a Katina Medina Mora, Abril Schmucler y Lucía Contreras tras su denuncia por abuso sexual",
+    "url": "https://elpais.com/mexico/2026-12-22/el-cine-mexicano-arropa-a-katina-medina-mora-abril-schmucler-y-lucia-contreras-tras-su-denuncia-por-abuso-sexual.html"
+   },
+   {
+    "nombre": "El Financiero: Balean a Gerardo Arredondo, aspirante del PAN a alcaldía de Salamanca; ya había sido secuestrado este año",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/21/balean-a-gerardo-arredondo-aspirante-del-pan-a-alcaldia-de-salamanca-guanajuato/"
+   },
+   {
+    "nombre": "El Universal: Atacan a balazos a Gerardo Arredondo, aspirante del PAN a la alcaldía de Salamanca; reportan que está estable",
+    "url": "https://www.eluniversal.com.mx/estados/atacan-a-balazos-a-gerardo-arredondo-aspirante-del-pan-a-la-alcaldia-de-salamanca-reportan-que-esta-estable/"
+   },
+   {
+    "nombre": "El País México: La violencia política se adelanta a las urnas: México entra en la carrera electoral de 2027 bajo amenaza",
+    "url": "https://elpais.com/mexico/2026-12-22/la-violencia-politica-se-adelanta-a-las-urnas-mexico-entra-en-la-carrera-electoral-de-2027-bajo-amenaza.html"
+   },
+   {
+    "nombre": "La Jornada: Lesionan en atentado a aspirante del PAN a edil de Salamanca",
+    "url": "https://www.jornada.com.mx/2026/12/22/estados/022n2est?partner=rss"
+   },
+   {
+    "nombre": "Expansión México: Pemex reconoce retrasos en la distribución de combustibles, pero descarta desabasto",
+    "url": "https://expansion.mx/empresas/2026/12/21/pemex-reconoce-retrasos-distribucion-combustibles"
+   },
+   {
+    "nombre": "El Financiero: ‘Dale más gasolina...si la encuentras’: Pemex descarta escasez de combustible pero admite retrasos",
+    "url": "https://www.elfinanciero.com.mx/economia/2026/12/22/dale-mas-gasolinasi-la-encuentras-pemex-descarta-escasez-de-combustible-pero-admite-retrasos/"
+   },
+   {
+    "nombre": "El Universal: Pemex regulariza combustibles; retrasos se debe a mal clima y mantenimiento, asegura",
+    "url": "https://www.eluniversal.com.mx/cartera/pemex-regulariza-combustibles-retrasos-se-debe-a-mal-clima-y-mantenimiento/"
+   },
+   {
+    "nombre": "Expansión México: La saturación logística de Pemex y menores proveedores provoca la escasez de gasolina",
+    "url": "https://expansion.mx/empresas/2026/12/21/escasez-gasolina-temporada-navidena-saturacion-pemex"
+   },
+   {
+    "nombre": "El Financiero: ‘Pemex no puede de surtir a todo el mercado’: Las razones detrás de la escasez de gasolina en México",
+    "url": "https://www.elfinanciero.com.mx/economia/2026/12/21/pemex-no-puede-de-surtir-a-todo-el-mercado-las-razones-detras-de-la-escasez-de-gasolina-en-mexico/"
+   },
+   {
+    "nombre": "El Financiero: ‘Se le complica el viaje a Santa Claus’: Hay escasez de gasolina en nueve estados de México",
+    "url": "https://www.elfinanciero.com.mx/economia/2026/12/20/escasez-de-gasolina-en-mexico-que-estados-tienen-problemas-de-suministro-antes-de-navidad/"
+   },
+   {
+    "nombre": "El Universal: FGR entrega a Erika \"N\" a la Fiscalía de CDMX; la requieren por feminicidio de Carolina Flores, exreina de belleza",
+    "url": "https://www.eluniversal.com.mx/nacion/fgr-entrega-a-erika-n-a-la-fiscalia-de-cdmx-la-requieren-por-feminicidio-de-carolina-flores-exreina-de-belleza/"
+   },
+   {
+    "nombre": "El Financiero: Extraditan a México a Erika ‘N’, suegra y presunta feminicida de Carolina Flores, exreina de belleza",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/21/feminicidio-de-carolina-flores-exreina-de-belleza-extratidan-a-erika-n-su-suegra-a-mexico-desde-venezuela/"
+   },
+   {
+    "nombre": "El Universal: Extraditan de Venezuela a Erika \"N\" por feminicidio de exreina de belleza; Fiscalía capitalina la buscaba desde abril",
+    "url": "https://www.eluniversal.com.mx/nacion/extraditan-de-venezuela-a-erika-n-por-feminicidio-de-exreina-de-belleza-fiscalia-capitalina-la-buscaba-desde-abril/"
+   },
+   {
+    "nombre": "El País México: El final de la huida de Érika Herrera, la mujer que disparó seis veces a su nuera Carolina Flores porque “la hizo enojar”",
+    "url": "https://elpais.com/mexico/2026-12-22/el-final-de-la-huida-de-erika-herrera-la-mujer-que-disparo-seis-veces-a-su-nuera-carolina-flores-porque-la-hizo-enojar.html"
+   },
+   {
+    "nombre": "La Jornada: Entrega Venezuela a la FGR a mujer que asesinó a su nuera, ex reina de belleza de BC",
+    "url": "https://www.jornada.com.mx/2026/12/22/capital/026n2cap?partner=rss"
+   },
+   {
+    "nombre": "El Economista: Detienen a Erika \"N\" tras su extradición a México por probable participación en feminicidio en CDMX",
+    "url": "https://www.eleconomista.com.mx/estados/detienen-erika-n-extradicion-mexico-probable-participacion-feminicidio-cdmx-20261221-850161.html"
+   },
+   {
+    "nombre": "La Moncloa: El Gobierno prorroga hasta el 31 de enero el escudo social frente al contexto internacional inflacionista",
+    "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/211226-rueda-prensa-ministros.aspx?qfr=1"
+   },
+   {
+    "nombre": "Europa Press Nacional: Rufián ve \"lógico\" el indulto a García Ortiz por la \"salvajada\" de su condena y cree que el PP hará lo mismo con Kitchen",
+    "url": "https://www.europapress.es/nacional/noticia-rufian-ve-logico-indulto-garcia-ortiz-salvajada-condena-cree-pp-hara-mismo-kitchen-20261222104228.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: El BOE publica el indulto al ex fiscal general del Estado por razones de \"justicia y equidad\"",
+    "url": "https://www.europapress.es/nacional/noticia-boe-publica-indulto-ex-fiscal-general-estado-razones-justicia-equidad-20261222075454.html"
+   },
+   {
+    "nombre": "El País España: El indulto a García Ortiz dispara la tensión en pleno traspaso de poderes",
+    "url": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html"
+   },
+   {
+    "nombre": "La Vanguardia: Indulto para el ex fiscal general del Estado",
+    "url": "https://www.lavanguardia.com/opinion/20261222/11714354/indulto-ex-fiscal-general.html"
+   },
+   {
+    "nombre": "Expansión: Sánchez salda con el indulto su deuda oculta con su fiscal general del Estado",
+    "url": "https://www.expansion.com/economia/2026/12/22/sanchez-salda-indulto-deuda-oculta-fiscal-general.html"
+   },
+   {
+    "nombre": "El Mundo: Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html"
+   },
+   {
+    "nombre": "El País España: Las asociaciones de fiscales y jueces discrepan sobre el indulto a García Ortiz",
+    "url": "https://elpais.com/espana/2026-12-21/las-asociaciones-de-fiscales-y-jueces-discrepan-sobre-el-indulto-a-garcia-ortiz.html"
+   },
+   {
+    "nombre": "El País España: Feijóo considera que el indulto al ex fiscal general “abunda en el desprecio profundo del Gobierno a la justicia”",
+    "url": "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html"
+   },
+   {
+    "nombre": "El Mundo: Emilio Delgado defiende el indulto a García Ortiz porque a su juicio se le condenó \"sin pruebas\" y tilda de \"festival de hipocresía\" las críticas de PP y Vox",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b29242ee85ece341d8b45c0.html"
+   },
+   {
+    "nombre": "El País España: Las claves del indulto a García Ortiz: ¿Cómo lo argumenta el Gobierno? ¿Lo puede anular el Supremo?",
+    "url": "https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html"
+   },
+   {
+    "nombre": "El Mundo: Moncloa defiende su indulto 'in extremis' al ex fiscal general: \"La Justicia hizo su trabajo y el Gobierno hace uso de su prerrogativa\"",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b291e2fe85ece646c8b4587.html"
+   },
+   {
+    "nombre": "La Vanguardia: El ex fiscal general García Ortiz recibe el indulto como “una reparación simbólica” a una condena “injusta”",
+    "url": "https://www.lavanguardia.com/politica/20261221/11714001/garcia-ortiz-recibe-indulto-reparacion-simbolica-condena-injusta.html"
+   },
+   {
+    "nombre": "La Vanguardia: González Amador recurrirá el indulto al ex fiscal general que analizará el Supremo",
+    "url": "https://www.lavanguardia.com/politica/20261221/11713782/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo.html"
+   },
+   {
+    "nombre": "El País España: Alberto González Amador recurrirá el indulto al ex fiscal general del Estado",
+    "url": "https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html"
+   },
+   {
+    "nombre": "El País España: El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
+    "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html"
+   },
+   {
+    "nombre": "El Mundo: Los argumentos del indulto: \"García Ortiz tuvo como finalidad preservar el buen nombre de la Fiscalía\"",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b2816a2fc6c830b138b457e.html"
+   },
+   {
+    "nombre": "El Mundo: Del banquero Alfredo Sáenz a los militares del Yak-42: 494 indultos de otros presidentes en funciones pero ninguno a un fiscal general del Estado",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b27d386e4d4d8a7188b4570.html"
+   },
+   {
+    "nombre": "El Mundo: El Gobierno indulta a su fiscal general del Estado como último acto de la 'era Sánchez'",
+    "url": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html"
+   },
+   {
+    "nombre": "Expansión: El Gobierno indultará este lunes al ex fiscal general del Estado Álvaro García Ortiz",
+    "url": "https://www.expansion.com/economia/2026/12/20/gobierno-indultara-lunes-ex-fiscal-general-alvaro-garcia-ortiz.html"
+   },
+   {
+    "nombre": "El Mundo: Una decisión sin apenas consecuencias prácticas para el ex fiscal general y que aún no es definitiva: va a ser recurrida por la víctima, González Amador",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b28f362fc6c83be538b458a.html"
+   },
+   {
+    "nombre": "La Vanguardia: Sánchez lanza un último mensaje al Supremo con un indulto simbólico al exfiscal general",
+    "url": "https://www.lavanguardia.com/politica/20261222/11714337/sanchez-lanza-ultimo-mensaje-supremo-indulto-simbolico-exfiscal-general.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Torres rechaza las críticas del PP por el indulto al exfiscal porque ellos \"indultaron mucho más\"",
+    "url": "https://www.europapress.es/nacional/noticia-torres-rechaza-criticas-pp-indulto-exfiscal-porque-ellos-indultaron-mucho-mas-20261222011052.html"
+   },
+   {
+    "nombre": "Expansión: Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en su último Consejo de Ministros",
+    "url": "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html"
+   },
+   {
+    "nombre": "El País España: El Supremo condenó dividido a García Ortiz por una filtración cuyo autor material se desconoce",
+    "url": "https://elpais.com/espana/2026-12-21/el-supremo-condeno-dividido-a-garcia-ortiz-por-una-filtracion-cuyo-autor-material-se-desconoce.html"
+   },
+   {
+    "nombre": "El Mundo: García Ortiz, tras ser indultado: \"Quiero expresar mi sincero agradecimiento de manera especial al presidente Pedro Sánchez\"",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b291308fdddffb5208b4591.html"
+   },
+   {
+    "nombre": "El Mundo: Los otros indultos con Sánchez en retirada: Álvaro García Ortiz, el maquinista del Alvia, un ex alcalde socialista y un ciudadano particular",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html"
+   },
+   {
+    "nombre": "El País España: Indulto, amnistía, amparo",
+    "url": "https://elpais.com/espana/2026-12-21/indulto-amnistia-amparo.html"
+   },
+   {
+    "nombre": "El País España: La reparación de una injusticia",
+    "url": "https://elpais.com/espana/2026-12-21/la-reparacion-de-una-injusticia.html"
+   },
+   {
+    "nombre": "El Mundo: El portazo final del presidente que acabó indultándose a sí mismo",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b283947e9cf4aa82c8b4585.html"
+   },
+   {
+    "nombre": "El Mundo: Colofón a la era del abrazo al 'lawfare' desde Moncloa: García Ortiz, símbolo del choque de Sánchez contra la Justicia y Ayuso",
+    "url": "https://www.elmundo.es/espana/2026/12/20/6b2804dfe9cf4aa5258b4571.html"
+   },
+   {
+    "nombre": "El País Economía: El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
+    "url": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html"
+   },
+   {
+    "nombre": "La Vanguardia: El Gobierno prorroga un mes el escudo social y deja en manos de PP y Vox su renovación",
+    "url": "https://www.lavanguardia.com/economia/20261221/11713983/gobierno-prorroga-mes-escudo-social-descuentos-20-centimos-gasoleo.html"
+   },
+   {
+    "nombre": "Europa Press Economía: El BOE publica la prórroga del 'escudo antiopas' hasta el 31 de diciembre de 2027",
+    "url": "https://www.europapress.es/economia/noticia-boe-publica-prorroga-escudo-antiopas-31-diciembre-2027-20261222083841.html"
+   },
+   {
+    "nombre": "Europa Press Economía: El BOE publica la prórroga del escudo anticrisis, que incluye más tiempo para justificar ayudas del Moves III",
+    "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-boe-publica-prorroga-escudo-anticrisis-incluye-mas-tiempo-justificar-ayudas-moves-iii-20261222082406.html"
+   },
+   {
+    "nombre": "El País Economía: España asume casi un tercio de todo el gasto fiscal europeo para combatir la crisis energética en 2026",
+    "url": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html"
+   },
+   {
+    "nombre": "El País Economía: Patada hacia adelante para las ayudas energéticas",
+    "url": "https://cincodias.elpais.com/opinion/2026-12-22/patada-hacia-adelante-para-las-ayudas-energeticas.html"
+   },
+   {
+    "nombre": "El País Economía: El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+    "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: ¿Qué supone que Vox y Frente Amplio accedan por primera vez a la Mesa del Senado?",
+    "url": "https://www.europapress.es/nacional/noticia-supone-vox-frente-amplio-accedan-primera-vez-mesa-senado-20261222103705.html"
+   },
+   {
+    "nombre": "El Mundo: Pacto del PSOE con todas las izquierdas: ERC tendrá por primera vez desde la Transición un puesto en la Mesa del Congreso y el Frente Amplio se asegura plaza en la del Senado",
+    "url": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html"
+   },
+   {
+    "nombre": "La Vanguardia: El PSOE cederá un puesto en la Mesa del Congreso a ERC y otro al Frente Amplio en el Senado",
+    "url": "https://www.lavanguardia.com/politica/20261221/11714357/psoe-cedera-puesto-mesa-congreso-erc-frente-amplio-senado.html"
+   },
+   {
+    "nombre": "La Vanguardia: PP y Vox dejan “para el final” las cuestiones difíciles tras lograr el pacto en Congreso y Senado",
+    "url": "https://www.lavanguardia.com/politica/20261222/11714415/pp-vox-dejan-final-cuestiones-dificiles-lograr-pacto-congreso-senado.html"
+   },
+   {
+    "nombre": "El Mundo: El PP presidirá el Congreso y el Senado tras cerrar su primer acuerdo con Vox, mientras siguen buscando \"puntos de encuentro en lo referido al Ejecutivo\"",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b2929d1fdddffd9628b45a5.html"
+   },
+   {
+    "nombre": "La Vanguardia: El PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox",
+    "url": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html"
+   },
+   {
+    "nombre": "El Mundo: Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html"
+   },
+   {
+    "nombre": "El Mundo: Vox pide asiento en la Mesa del Congreso y confirma que es uno de los puntos en negociación con el PP: \"No está cerrado\"",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b290915e4d4d827728b4584.html"
+   },
+   {
+    "nombre": "El Mundo: El diálogo de PP y Vox encara la recta definitiva con el primer 'test' público mientras Abascal se reserva la decisión clave",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b2843d4e85ecea0368b4575.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Gobierno, PP y Vox retoman este martes la negociación para el traspaso de poderes entre choques y reproches mutuos",
+    "url": "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-retoman-martes-negociacion-traspaso-poderes-choques-reproches-mutuos-20261222081549.html"
+   },
+   {
+    "nombre": "El Mundo: El Gobierno acusa al PP de \"generar polémicas vacías\" con el traspaso de poderes para desviar el foco de su negociación con Vox",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b283ca8fdddffbb438b4593.html"
+   },
+   {
+    "nombre": "El Mundo: El PP reduce a \"24 páginas y un Excel\" el \"conocimiento\" aportado en el traspaso de poderes y el Gobierno responde: \"Es exactamente lo que solicitaron\"",
+    "url": "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html"
+   },
+   {
+    "nombre": "Expansión: Concluye la primera reunión del traspaso de poderes sin que el Gobierno entregue ningún documento a PP y Vox",
+    "url": "https://www.expansion.com/economia/2026/12/17/concluye-primera-reunion-traspaso-poderes-gobierno-entregue-documento-pp-vox.html"
+   },
+   {
+    "nombre": "Expansión: Mañana arranca la negociación de PP y Vox con el Gobierno para el traspaso de poderes",
+    "url": "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html"
+   },
+   {
+    "nombre": "Expansión: El traspaso de poderes avanza hoy con dos reuniones técnicas en economía y política exterior",
+    "url": "https://www.expansion.com/economia/2026/12/22/traspaso-poderes-avanza-hoy-dos-reuniones-tecnicas-economia-politica-exterior.html"
+   },
+   {
+    "nombre": "El Mundo: El PP denuncia que el Gobierno deja \"vendido\" a Feijóo en la negociación de los Presupuestos europeos",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b29910a21efa0371b8b4576.html"
+   },
+   {
+    "nombre": "Banco de España: La deuda de las Administraciones Públicas se situó en octubre de 2026 en el 98,9 % del PIB",
+    "url": "https://www.bde.es/wbe/es/noticias-eventos/actualidad-banco-espana/deuda-aapp-octubre26.html"
+   },
+   {
+    "nombre": "Expansión: La deuda se modera en octubre al 98,9% del PIB y se aleja de los máximos de septiembre",
+    "url": "https://www.expansion.com/economia/2026/12/18/deuda-modera-octubre-98-9-pib-aleja-maximos-septiembre.html"
+   }
+  ]
+ }
+]

@@ -1,13 +1,23 @@
 [
  {
   "bloque": "mundo",
+  "fuente": "El País Internacional",
+  "grupo": "PRISA",
+  "tipo": "medio",
+  "titulo": "La UE ve amenazada su soberanía económica con la ley estadounidense que restringe las exportaciones a China",
+  "resumen": "Países Bajos advierte del impacto sobre ASML, la tecnológica europea más valiosa",
+  "enlace": "https://elpais.com/internacional/2026-12-22/la-ue-ve-amenazada-su-soberania-economica-con-la-ley-estadounidense-que-restringe-las-exportaciones-a-china.html",
+  "fecha": "2026-12-22T11:32:22+00:00"
+ },
+ {
+  "bloque": "mundo",
   "fuente": "The Guardian",
   "grupo": "Guardian Media Group",
   "tipo": "medio",
-  "titulo": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
-  "resumen": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as on",
-  "enlace": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
-  "fecha": "2026-12-22T11:19:18+00:00"
+  "titulo": "MPs say poorest households should get up to £250 extra winter fuel bill help to offset ‘grossly unfair’ flaws in government’s scheme – UK politics live",
+  "resumen": "Plans for the Household Energy Payment will see almost three quarters of a million homes that need it miss out Andy Burnham has confirmed that he wants his new version of the House of Lords to be elected on the basis of a regional list system. In his interview with the Parenting Hell with Rob Becket",
+  "enlace": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+  "fecha": "2026-12-22T11:28:57+00:00"
  },
  {
   "bloque": "mundo",
@@ -17,7 +27,17 @@
   "titulo": "Mohammed Hassan jailed for eight years after sexually assaulting Joanne Young – latest updates",
   "resumen": "The judge says he considers this an ‘exceptional case which requires a sentence above the top of the sentencing range’ Before passing his sentence, Mr Justice Saini mentioned the difficulties faced by police and the courts in tracking down the internet history central to a case of this nature. “I co",
   "enlace": "https://www.theguardian.com/uk-news/live/2026/dec/22/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-  "fecha": "2026-12-22T11:18:38+00:00"
+  "fecha": "2026-12-22T11:21:42+00:00"
+ },
+ {
+  "bloque": "mundo",
+  "fuente": "The Guardian",
+  "grupo": "Guardian Media Group",
+  "tipo": "medio",
+  "titulo": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+  "resumen": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as on",
+  "enlace": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+  "fecha": "2026-12-22T11:19:18+00:00"
  },
  {
   "bloque": "mundo",
@@ -68,16 +88,6 @@
   "resumen": "Alice Sharpe appeals for return of cycling medals after Olympic backpack containing them was taken on Monday An Irish Olympic cyclist has said she is “heartbroken” after a series of medals she won were stolen from her car in Cambridge. In a post on social media, Alice Sharpe, who competed in the 202",
   "enlace": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
   "fecha": "2026-12-22T10:32:43+00:00"
- },
- {
-  "bloque": "mundo",
-  "fuente": "The Guardian",
-  "grupo": "Guardian Media Group",
-  "tipo": "medio",
-  "titulo": "MPs say poorest households should get up to £250 extra winter fuel bill help to offset ‘grossly unfair’ flaws in government’s scheme – UK politics live",
-  "resumen": "Plans for the Household Energy Payment will see almost three quarters of a million homes that need it miss out The widespread use of artificial intelligence could “blow a £110bn hole” in Britain’s public finances by 2036-37, according to a study that illustrates the potential impact of the technolog",
-  "enlace": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
-  "fecha": "2026-12-22T10:26:15+00:00"
  },
  {
   "bloque": "mundo",
@@ -1838,6 +1848,26 @@
   "resumen": "La IA no solo está mejorando; está mejorando en mejorarse a sí misma, advierte el actor Joseph Gordon-Levitt, defensor mundial de la ONU para la Gobernanza Digital Centrada en el Ser Humano. El Foro de Gobernanza de Internet reúne en Nairobi a unos 11.000 participantes de más de 160 países en plena ",
   "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542299",
   "fecha": "2026-12-15T12:00:00+00:00"
+ },
+ {
+  "bloque": "mexico",
+  "fuente": "El Financiero",
+  "grupo": "El Financiero",
+  "tipo": "medio",
+  "titulo": "El clima no cabe en un sexenio",
+  "resumen": "Golpea primero a los más vulnerables, pero ya alcanza a quienes se creían a salvo. En Estados Unidos, 21 desastres climáticos costaron 50 mil millones de dólares entre enero y septiembre 2026, y desde 1980 la cuenta supera los 3.2 billones.",
+  "enlace": "https://www.elfinanciero.com.mx/opinion/nelly-ramirez-moncada/2026/12/22/el-clima-no-cabe-en-un-sexenio/",
+  "fecha": "2026-12-22T11:28:09+00:00"
+ },
+ {
+  "bloque": "mexico",
+  "fuente": "El Universal",
+  "grupo": "El Universal",
+  "tipo": "medio",
+  "titulo": "Bolsa de EU alcanza su mejor racha en 20 meses",
+  "resumen": "El S&P 500 acumula ganancia de 6.6% desde el miércoles de la semana pasada",
+  "enlace": "https://www.eluniversal.com.mx/cartera/bolsa-de-eu-alcanza-su-mejor-racha-en-20-meses/",
+  "fecha": "2026-12-22T11:19:09+00:00"
  },
  {
   "bloque": "mexico",
@@ -7364,6 +7394,46 @@
   "fuente": "El Mundo",
   "grupo": "Unidad Editorial",
   "tipo": "medio",
+  "titulo": "Yolanda Díaz se despide de la política activa \"con la conciencia muy tranquila\" y reclama a PP y Vox que \"abandonen el odio\"",
+  "resumen": "La vicepresidenta segunda en funciones avisa al futuro Gobierno de Feijóo de que España no se merece retroceder en derechos y ensalza el diálogo social Leer",
+  "enlace": "https://www.elmundo.es/espana/2026/12/22/6b2a5d63fc6c83113c8b4582.html",
+  "fecha": "2026-12-22T11:23:03+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "La Vanguardia",
+  "grupo": "Grupo Godó",
+  "tipo": "medio",
+  "titulo": "11076, el Gordo de la Lotería de Navidad 2026",
+  "resumen": "El sorteo de la Lotería de Navidad 2026, minuto a minuto desde el Teatro Real, con todos los números premiados, las localidades agraciadas con el Gordo, la pedrea, las terminaciones y los reintegros",
+  "enlace": "https://www.lavanguardia.com/loterias/20261222/11713763/loteria-de-navidad-2026-sorteo-el-gordo-comprobar-decimos-numeros-ultima-hora-en-directo.html",
+  "fecha": "2026-12-22T11:20:10+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "La Vanguardia",
+  "grupo": "Grupo Godó",
+  "tipo": "medio",
+  "titulo": "La Guardia Civil intercepta 178 kilos de cocaína en el puerto de Tarragona",
+  "resumen": "La droga llegó oculta mediante el sistema conocido como 'gancho ciego', oculta entre enseres legales",
+  "enlace": "https://www.lavanguardia.com/local/tarragona/20261222/11714808/guardia-civil-intercepta-178-kilos-cocaina-puerto-tarragona.html",
+  "fecha": "2026-12-22T11:15:58+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "La Vanguardia",
+  "grupo": "Grupo Godó",
+  "tipo": "medio",
+  "titulo": "Inés Granollers será la representante de ERC en la Mesa del Congreso",
+  "resumen": "Oriol Junqueras anuncia el nombre de una de las cuatro secretarías del órgano de gobierno de la Cámara Baja tras un acuerdo con el PSOE y el resto de las izquierdas",
+  "enlace": "https://www.lavanguardia.com/politica/20261222/11714801/ines-granollers-sera-representante-erc-mesa-congreso.html",
+  "fecha": "2026-12-22T11:13:00+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "El Mundo",
+  "grupo": "Unidad Editorial",
+  "tipo": "medio",
   "titulo": "El Gobierno concede la máxima distinción jurídica a Marlaska... por sus años en el CGPJ, donde entró a propuesta del PP",
   "resumen": "Leer",
   "enlace": "https://www.elmundo.es/espana/2026/12/22/6b2a5179e9cf4a78298b4571.html",
@@ -7378,6 +7448,56 @@
   "resumen": "Una persona que vive sola no puede tener un patrimonio neto igual o superior a tres veces la renta garantizada anual del IMV: cuantía que en 2026 se sitúa en 26.409,6 euros. El límite general de ingresos personales para tener derecho a la pensión cuando el beneficiario vive solo asciende a 8.803,20 ",
   "enlace": "https://www.expansion.com/economia/2026/12/22/toca-gordo-loteria-navidad-perder-pension-ingreso-minimo-vital.html",
   "fecha": "2026-12-22T10:53:54+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "La Vanguardia",
+  "grupo": "Grupo Godó",
+  "tipo": "medio",
+  "titulo": "El Gordo de la Lotería de Navidad, el 11076, se queda en Burgos",
+  "resumen": "El primer premio está dotado con cuatro millones de euros a la serie, 400.000 euros por décimo, y este año reparte hasta 820 millones de euros, más que en ningún otro sorteo de la historia",
+  "enlace": "https://www.lavanguardia.com/loterias/20261222/11710865/xxxxx-gordo-loteria-navidad-2026.html",
+  "fecha": "2026-12-22T10:24:33+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "La Vanguardia",
+  "grupo": "Grupo Godó",
+  "tipo": "medio",
+  "titulo": "El descubridor de Ella Baila Sola se pronuncia sobre la última polémica del dueto: “Los tres somos dueños”",
+  "resumen": "Gonzalo Benavides aclara en 'Y ahora Sonsoles' si las dos componentes del grupo pueden usar el nombre",
+  "enlace": "https://www.lavanguardia.com/gente/20261222/11714752/descubridor-baila-sola-pronuncia-sobre-ultima-polemica-dueto-tres-duenos.html",
+  "fecha": "2026-12-22T10:22:13+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "La Vanguardia",
+  "grupo": "Grupo Godó",
+  "tipo": "medio",
+  "titulo": "Colas de hasta 40 minutos en el aeropuerto de El Prat por la huelga de los vigilantes de seguridad",
+  "resumen": "El paro se mantiene a pesar de la reunión con la empresa I-SEC y la mediación de la Generalitat prevista para este martes",
+  "enlace": "https://www.lavanguardia.com/local/barcelona/20261222/11714750/colas-40-minutos-aeropuerto-prat-huelga-vigilantes-seguridad.html",
+  "fecha": "2026-12-22T10:20:31+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "La Vanguardia",
+  "grupo": "Grupo Godó",
+  "tipo": "medio",
+  "titulo": "Expulsados de Catalunya 364 multirreincidentes que acumulaban más de 3.200 detenciones",
+  "resumen": "Contaban con antecedentes policiales por delitos contra el patrimonio, como robos con fuerza o hurtos, pero también delitos más graves como homicidios, lesiones o agresiones sexuales o detenciones ilegales",
+  "enlace": "https://www.lavanguardia.com/politica/20261222/11714743/expulsados-catalunya-364-multirreincidentes-acumulaban-mas-3-200-detenciones.html",
+  "fecha": "2026-12-22T10:14:30+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "La Vanguardia",
+  "grupo": "Grupo Godó",
+  "tipo": "medio",
+  "titulo": "El segundo premio de la Lotería de Navidad queda muy repartido, con el pellizco más grande en Albacete y Tenerife",
+  "resumen": "El 41078, con 125.000 euros por décimo, ha regado toda España con el grueso del premio en el municipio manchego de Caudete",
+  "enlace": "https://www.lavanguardia.com/loterias/20261222/11710862/41078-segundo-premio-loteria-navidad-2026.html",
+  "fecha": "2026-12-22T10:12:35+00:00"
  },
  {
   "bloque": "espana",
@@ -7404,10 +7524,60 @@
   "fuente": "La Vanguardia",
   "grupo": "Grupo Godó",
   "tipo": "medio",
-  "titulo": "Lotería de Navidad | Un sorteo, hasta ahora, de quintos premios: 46081, 80438, 94529, 91256, 09445, 54028 y 68127",
-  "resumen": "Toda la última hora de la Lotería de Navidad 2026 desde el Teatro Real, con los números premiados, dónde ha tocado el Gordo, la pedrea, las terminaciones y los reintegros",
-  "enlace": "https://www.lavanguardia.com/loterias/20261222/11713763/loteria-de-navidad-2026-sorteo-el-gordo-comprobar-decimos-numeros-ultima-hora-en-directo.html",
-  "fecha": "2026-12-22T09:57:43+00:00"
+  "titulo": "83256 y 63042, los cuartos premios de la Lotería de Navidad 2026",
+  "resumen": "Los agraciados con los cuartos premios se llevan 20.000 euros al décimo",
+  "enlace": "https://www.lavanguardia.com/loterias/20261222/11710916/83256-primer-cuarto-premio-loteria-navidad-2026.html",
+  "fecha": "2026-12-22T10:07:31+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "La Vanguardia",
+  "grupo": "Grupo Godó",
+  "tipo": "medio",
+  "titulo": "FACUA denuncia a Telemadrid por emitir un anuncio de Israel que promociona territorio palestino ocupado como propio",
+  "resumen": "La asociación de consumidores, junto a la asociación Hadaf-Justicia para Palestina, ha denunciado la campaña publicitaria 'I am Israel. Yours to explore' ante la Dirección General de Consumo del Gobierno",
+  "enlace": "https://www.lavanguardia.com/television/20261222/11714731/facua-denuncia-telemadrid-emitir-anuncio-israel-promociona-territorio-palestino-ocupado-propio.html",
+  "fecha": "2026-12-22T10:04:38+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "La Vanguardia",
+  "grupo": "Grupo Godó",
+  "tipo": "medio",
+  "titulo": "Burnham y Feijóo abordan el refuerzo de las relaciones entre el Reino Unido y España",
+  "resumen": "El premier brirtánico destaca en una llamada con el que pronto será su homólogo español la necesidad “de respetar y aplicar el acuerdo entre el Reino Unido y la UE sobre Gibraltar”",
+  "enlace": "https://www.lavanguardia.com/politica/20261222/11714726/burnham-feijoo-abordan-refuerzo-relaciones-reino-unido-espana.html",
+  "fecha": "2026-12-22T10:01:37+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "La Vanguardia",
+  "grupo": "Grupo Godó",
+  "tipo": "medio",
+  "titulo": "Olvídate del coche para los trayectos cortos: las 7 bicicletas eléctricas con las que tendrás que hacer poco esfuerzo",
+  "resumen": "Gastar menos en una bicicleta eléctrica tiene su letra pequeña: o te quedas con menos autonomía, o con menos cobertura si algo falla. Comparamos siete modelos para que sepas qué recibes",
+  "enlace": "https://www.lavanguardia.com/comprar/motor/20261103/11674286/olvidate-coche-trayectos-cortos-bicicletas-electricas-poco-esfuerzo-mkt-alie.html",
+  "fecha": "2026-12-22T09:59:35+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "La Vanguardia",
+  "grupo": "Grupo Godó",
+  "tipo": "medio",
+  "titulo": "Adelante Andalucía y el BNG pactan un grupo parlamentario conjunto con portavocía rotatoria",
+  "resumen": "El PNV y Coalición Canaria perfilan también una alianza para esquivar el grupo mixto a las puertas de la constitución de las Cortes",
+  "enlace": "https://www.lavanguardia.com/politica/20261222/11714708/adelante-andalucia-bng-pactan-grupo-parlamentario-conjunto-portavocia-rotatoria.html",
+  "fecha": "2026-12-22T09:58:31+00:00"
+ },
+ {
+  "bloque": "espana",
+  "fuente": "La Vanguardia",
+  "grupo": "Grupo Godó",
+  "tipo": "medio",
+  "titulo": "El déficit comercial escala un 34,6% hasta octubre y alcanza los 61.665 millones",
+  "resumen": "En los primeros diez meses del año, las importaciones sumaron 337.207 millones de euros, con un aumento del 7,6%, frente a los 398.872 millones de las exportaciones, una crecida del 3,8%",
+  "enlace": "https://www.lavanguardia.com/economia/20261222/11714710/deficit-comercial-escala-34-6-octubre-alcanza-61-665-millones.html",
+  "fecha": "2026-12-22T09:54:46+00:00"
  },
  {
   "bloque": "espana",
@@ -7534,7 +7704,7 @@
   "fuente": "La Vanguardia",
   "grupo": "Grupo Godó",
   "tipo": "medio",
-  "titulo": "Lotería de Navidad 2026: el mapa en tiempo real de dónde están cayendo los premios",
+  "titulo": "Mapa en tiempo real de dónde están cayendo los premios",
   "resumen": "El premio gordo repartirá cuatro millones por serie, cuatrocientos mil al décimo en nuestro país",
   "enlace": "https://www.lavanguardia.com/loterias/20261222/11714670/loteria-navidad-2026-mapa-donde-ha-tocado-premios.html",
   "fecha": "2026-12-22T09:21:37+00:00"
@@ -7604,8 +7774,8 @@
   "fuente": "La Vanguardia",
   "grupo": "Grupo Godó",
   "tipo": "medio",
-  "titulo": "El agresor de Carlos Mazón declara en el juzgado de Alicante tras entregarse en comisaría",
-  "resumen": "El expresident de la Generalitat Valenciana presentó una denuncia en la Comisaría de Distrito Centro de Alicante y acudió a un centro hospitalario para ser evaluado tras recibir varios golpes",
+  "titulo": "Carlos Mazón, tras la agresión: “Deseo que esto no vuelva a pasar, ni a mí ni a nadie”",
+  "resumen": "",
   "enlace": "https://www.lavanguardia.com/local/valencia/20261222/11714652/agresor-carlos-mazon-declara-juzgado-alicante-entregarse-comisaria.html",
   "fecha": "2026-12-22T08:51:11+00:00"
  },
@@ -7664,8 +7834,8 @@
   "fuente": "La Vanguardia",
   "grupo": "Grupo Godó",
   "tipo": "medio",
-  "titulo": "Un quinto premio toca en Granollers y La Ràpita y otro, íntegramente en Granada",
-  "resumen": "Los números 46081, 80438, 94529, 91256, 09445 , 54028 y 68127 han sido agraciados con quintos premios en la Lotería de Navidad 2026",
+  "titulo": "Granollers, La Ràpita, Ripollet y Granada copan los quintos premios de la Lotería de Navidad 2026",
+  "resumen": "Los números 46081, 80438, 94529, 91256, 09445 , 54028, 68127 y 42.599 han sido agraciados con quintos premios en la Lotería de Navidad 2026",
   "enlace": "https://www.lavanguardia.com/loterias/20261222/11710181/46081-primero-quintos-premios-loteria-navidad-2026.html",
   "fecha": "2026-12-22T08:30:34+00:00"
  },
@@ -7745,7 +7915,7 @@
   "grupo": "Europa Press",
   "tipo": "medio",
   "titulo": "El BOE publica la prórroga del escudo anticrisis, que incluye más tiempo para justificar ayudas del Moves III",
-  "resumen": "Se extiende hasta el 31 de enero la prohibición de despedir por causa de fuerza mayor o causas ETOP a las empresas beneficiarias de las ayudas",
+  "resumen": "El Boletín Oficial del Estado (BOE) ha publicado este martes el Real Decreto-ley aprobado ayer por el Gobierno en funciones por el que se prorrogan durante el mes de enero de 2027 las medidas del escudo anticrisis que decaían el 31 de diciembre de este año.",
   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-boe-publica-prorroga-escudo-anticrisis-incluye-mas-tiempo-justificar-ayudas-moves-iii-20261222082406.html",
   "fecha": "2026-12-22T07:24:06+00:00"
  },
@@ -8794,7 +8964,7 @@
   "fuente": "La Vanguardia",
   "grupo": "Grupo Godó",
   "tipo": "medio",
-  "titulo": "Otros 17 productos de pimienta retirados del mercado por contener semillas tóxicas",
+  "titulo": "La alerta por semillas tóxicas se amplía a otros 17 productos de pimienta",
   "resumen": "Se han distribuido por todo el territorio y corresponden a marcas muy conocidas del mercado",
   "enlace": "https://www.lavanguardia.com/vida/20261221/11714316/otros-17-productos-pimienta-retirados-mercado-contener-semillas-toxicas.html",
   "fecha": "2026-12-21T18:59:48+00:00"
@@ -9054,7 +9224,7 @@
   "fuente": "La Vanguardia",
   "grupo": "Grupo Godó",
   "tipo": "medio",
-  "titulo": "El error que debes evitar si te toca el Gordo de la Lotería de Navidad con un décimo compartido: podrías pagar más impuestos",
+  "titulo": "El error que debes evitar si te toca el Gordo con un décimo compartido",
   "resumen": "Lotería Navidad 2026, hoy en directo: última hora del sorteo de El Gordo",
   "enlace": "https://www.lavanguardia.com/loterias/20261221/11714107/error-debes-evitar-te-toca-gordo-navidad-decimo-compartido-podrias-pagar-mas-impuestos.html",
   "fecha": "2026-12-21T14:44:03+00:00"
