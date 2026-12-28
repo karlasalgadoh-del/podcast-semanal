@@ -4,18 +4,18 @@ name: Episodio del lunes
 on:
   schedule:
     # Hora de España, con cambio de verano e invierno incluido.
-    # El 28 de diciembre de 2026 GitHub arrancó con 8 horas de retraso. Por eso el primer
-    # intento es el domingo por la tarde. Los demás no hacen nada si el episodio ya existe.
-    - cron: "17 19 * * 0"
-      timezone: "Europe/Madrid"
-    - cron: "47 22 * * 0"
-      timezone: "Europe/Madrid"
-    - cron: "17 1 * * 1"
-      timezone: "Europe/Madrid"
+    # GitHub puede arrancar horas tarde. No importa: el episodio se publica en cuanto está listo.
     - cron: "17 4 * * 1"
+      timezone: "Europe/Madrid"
+    # Segundo intento: si el primero salió bien, no repite el episodio.
+    - cron: "17 5 * * 1"
       timezone: "Europe/Madrid"
   # Botón "Run workflow" para crear un episodio a mano.
   workflow_dispatch:
+  # Si alguien cambia a mano la página o el feed, se vuelven a publicar sin crear episodio.
+  push:
+    branches: [main]
+    paths: ["publico/**"]
 
 concurrency:
   group: podcast
@@ -30,6 +30,8 @@ jobs:
     timeout-minutes: 120
     permissions:
       contents: write
+    outputs:
+      huella: ${{ steps.feed.outputs.huella }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -40,6 +42,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Crear el episodio
+        if: github.event_name != 'push'
         run: python orquestador.py
         env:
           # La clave solo existe en este paso y nunca se escribe en pantalla.
@@ -48,6 +51,9 @@ jobs:
           PYTHONUNBUFFERED: "1"
       - name: Guardar el episodio en el repositorio
         run: bash guardar.sh "Publica el episodio de la semana"
+      - name: Anotar la huella del feed
+        id: feed
+        run: echo "huella=$(sha256sum < publico/feed.xml)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: publico
@@ -64,3 +70,19 @@ jobs:
     steps:
       - id: pages
         uses: actions/deploy-pages@v5
+      - name: Avisar a las apps de podcasts
+        # Si el aviso falla, el episodio sigue publicado y la app lo encontrará más tarde.
+        continue-on-error: true
+        env:
+          FEED: https://karlasalgadoh-del.github.io/podcast-semanal/feed.xml
+          HUELLA: ${{ needs.crear.outputs.huella }}
+        run: |
+          # Espera a que el feed nuevo se vea en internet (10 minutos como mucho).
+          for intento in $(seq 1 20); do
+            [ "$(curl -fsS "$FEED" | sha256sum)" = "$HUELLA" ] && break
+            echo "El feed nuevo aún no se ve (intento $intento)"
+            sleep 30
+          done
+          curl -fsS --retry 4 --retry-all-errors -w "Aviso enviado: %{http_code}\n" \
+            --data-urlencode "hub.mode=publish" --data-urlencode "hub.url=$FEED" \
+            https://pubsubhubbub.appspot.com/

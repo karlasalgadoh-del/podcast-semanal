@@ -68,3 +68,11 @@ def test_la_fecha_de_publicacion_es_la_real_y_no_una_futura():
 @pytest.mark.parametrize(("palabras", "ritmo"), [(3000, "+0%"), (3352, "+7%"), (9000, "+10%")])
 def test_la_voz_acelera_un_poco_si_el_guion_se_pasa_de_largo(palabras, ritmo):
     assert voz.ritmo("palabra " * palabras) == ritmo
+
+
+def test_el_feed_dice_donde_se_anuncian_los_episodios_nuevos():
+    canal = ET.fromstring(feed.crear_rss([])).find("channel")
+    enlaces = {
+        e.get("rel"): e.get("href") for e in canal.findall("{http://www.w3.org/2005/Atom}link")
+    }
+    assert enlaces == {"self": feed.WEB + "feed.xml", "hub": "https://pubsubhubbub.appspot.com/"}

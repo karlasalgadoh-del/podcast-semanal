@@ -25,9 +25,13 @@ AVISO = (
 )
 DESCRIPCION = "Una carta de Warren Buffett y las noticias del mundo, México y España. " + AVISO
 ITUNES = "http://www.itunes.com/dtds/podcast-1.0.dtd"
+ATOM = "http://www.w3.org/2005/Atom"
+# El "tablón de avisos" gratuito de Google: avisa a Pocket Casts cuando hay episodio nuevo.
+TABLON = "https://pubsubhubbub.appspot.com/"
 MADRID = ZoneInfo("Europe/Madrid")
 
 ET.register_namespace("itunes", ITUNES)
+ET.register_namespace("atom", ATOM)
 
 
 def cargar(ruta: Path = ARCHIVO) -> list[Episodio]:
@@ -83,6 +87,8 @@ def _poner_item(canal: ET.Element, episodio: Episodio) -> None:
 def _poner_cabecera(canal: ET.Element) -> None:
     _etiqueta(canal, "title", TITULO)
     _etiqueta(canal, "link", WEB)
+    _etiqueta(canal, f"{{{ATOM}}}link", rel="self", href=WEB + "feed.xml")
+    _etiqueta(canal, f"{{{ATOM}}}link", rel="hub", href=TABLON)
     _etiqueta(canal, "description", DESCRIPCION)
     _etiqueta(canal, "language", "es-mx")
     _etiqueta(canal, f"{{{ITUNES}}}author", TITULO)
