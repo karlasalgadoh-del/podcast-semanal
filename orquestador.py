@@ -4,7 +4,7 @@ Buffett -> noticias -> investigadores -> guionista -> verificador -> voz -> feed
 """
 
 import os
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 
 import feed
 import noticias
@@ -35,6 +35,14 @@ DESPEDIDA = (
 
 def fecha_madrid(ahora: datetime) -> str:
     return ahora.astimezone(feed.MADRID).date().isoformat()
+
+
+def fecha_episodio(ahora: datetime, evento: str) -> str:
+    """El reloj prepara siempre el episodio del lunes, aunque arranque el domingo o con retraso."""
+    if evento != "schedule":
+        return fecha_madrid(ahora)
+    manana = ahora.astimezone(feed.MADRID).date() + timedelta(days=1)
+    return (manana - timedelta(days=manana.weekday())).isoformat()
 
 
 def cartas_usadas(episodios: list[Episodio], fecha: str) -> set[int]:
@@ -80,6 +88,10 @@ def investigar_todo(gemini: Cerebro) -> dict[str, list[Tema]]:
     }
 
 
+def _ahora() -> str:
+    return datetime.now(UTC).isoformat(timespec="seconds")
+
+
 def grabar_episodio(guion: str, fecha: str, carta: Carta, fuentes: list[Enlace]) -> Episodio:
     GUIONES.mkdir(parents=True, exist_ok=True)
     (GUIONES / f"{fecha}.txt").write_text(guion + "\n", encoding="utf-8")
@@ -89,7 +101,7 @@ def grabar_episodio(guion: str, fecha: str, carta: Carta, fuentes: list[Enlace])
     if not MIN_SEGUNDOS <= segundos <= MAX_SEGUNDOS:
         print(f"::warning::El episodio dura {segundos // 60} minutos, fuera de 15 a 20.")
     titulo = f"{fecha}: carta de Buffett de {carta.ano}, mundo, México y España"
-    return Episodio(fecha, titulo, carta.ano, archivo, tamano, segundos, fuentes)
+    return Episodio(fecha, titulo, carta.ano, archivo, tamano, segundos, fuentes, _ahora())
 
 
 def crear_episodio(gemini: Cerebro, episodios: list[Episodio], fecha: str) -> Episodio:
@@ -102,8 +114,9 @@ def crear_episodio(gemini: Cerebro, episodios: list[Episodio], fecha: str) -> Ep
 
 
 def principal() -> None:
-    fecha, episodios = fecha_madrid(datetime.now(UTC)), feed.cargar()
-    if not hay_que_crear(episodios, fecha, os.environ.get("EVENTO", "")):
+    evento = os.environ.get("EVENTO", "")
+    fecha, episodios = fecha_episodio(datetime.now(UTC), evento), feed.cargar()
+    if not hay_que_crear(episodios, fecha, evento):
         print(f"INFO episodio={fecha} ya existe")
         return
     gemini = Gemini(os.environ.get("GEMINI_API_KEY", ""))

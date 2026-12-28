@@ -4,11 +4,15 @@ name: Episodio del lunes
 on:
   schedule:
     # Hora de España, con cambio de verano e invierno incluido.
-    # GitHub suele retrasarse, por eso empieza antes de las 6:30.
-    - cron: "17 4 * * 1"
+    # El 28 de diciembre de 2026 GitHub arrancó con 8 horas de retraso. Por eso el primer
+    # intento es el domingo por la tarde. Los demás no hacen nada si el episodio ya existe.
+    - cron: "17 19 * * 0"
       timezone: "Europe/Madrid"
-    # Segundo intento: si el primero salió bien, no repite el episodio.
-    - cron: "17 5 * * 1"
+    - cron: "47 22 * * 0"
+      timezone: "Europe/Madrid"
+    - cron: "17 1 * * 1"
+      timezone: "Europe/Madrid"
+    - cron: "17 4 * * 1"
       timezone: "Europe/Madrid"
   # Botón "Run workflow" para crear un episodio a mano.
   workflow_dispatch:

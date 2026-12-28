@@ -82,3 +82,12 @@ def test_si_todo_falla_avisa_sin_ensenar_la_clave(servidor):
 def test_sin_clave_se_detiene_al_principio():
     with pytest.raises(gemini.GeminiNoDisponible):
         gemini.Gemini("")
+
+
+def test_un_modelo_que_falla_dos_veces_pasa_al_final(servidor):
+    url, respuestas, recibidas = servidor
+    respuestas.extend([(503, {}), (200, BIEN), (503, {}), (200, BIEN), (200, BIEN)])
+    uno_y_dos = cliente(url)
+    for _ in range(3):
+        uno_y_dos.preguntar("rol", "tarea", {})
+    assert ["uno" in ruta for ruta, _ in recibidas] == [True, False, True, False, False]

@@ -64,3 +64,4 @@ class Episodio:
     bytes: int
     segundos: int
     fuentes: list[Enlace]
+    publicado: str = ""

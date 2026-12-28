@@ -1,4 +1,7 @@
 import xml.etree.ElementTree as ET
+from dataclasses import replace
+
+import pytest
 
 import feed
 import voz
@@ -54,3 +57,14 @@ def test_calcula_la_duracion_a_partir_del_tamano():
 
 def test_quita_simbolos_que_la_voz_leeria_mal():
     assert voz.limpiar("## Hola **mundo** [1]\n\n* Fin") == "Hola mundo\n\nFin"
+
+
+def test_la_fecha_de_publicacion_es_la_real_y_no_una_futura():
+    nuevo = replace(episodio("2027-01-04"), publicado="2027-01-03T23:10:00+00:00")
+    texto = ET.fromstring(feed.crear_rss([nuevo])).find("channel/item/pubDate").text
+    assert texto == "Sun, 03 Jan 2027 23:10:00 +0000"
+
+
+@pytest.mark.parametrize(("palabras", "ritmo"), [(3000, "+0%"), (3352, "+7%"), (9000, "+10%")])
+def test_la_voz_acelera_un_poco_si_el_guion_se_pasa_de_largo(palabras, ritmo):
+    assert voz.ritmo("palabra " * palabras) == ritmo

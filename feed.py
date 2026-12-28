@@ -62,15 +62,21 @@ def _etiqueta(padre: ET.Element, nombre: str, texto: str = "", **atributos: str)
     ET.SubElement(padre, nombre, atributos).text = texto
 
 
+def _publicado(episodio: Episodio) -> str:
+    """La hora real. Los primeros episodios no la guardaron: se usan las 6:00 de ese día."""
+    if episodio.publicado:
+        return format_datetime(datetime.fromisoformat(episodio.publicado))
+    return format_datetime(datetime.fromisoformat(episodio.fecha).replace(hour=6, tzinfo=MADRID))
+
+
 def _poner_item(canal: ET.Element, episodio: Episodio) -> None:
     item = ET.SubElement(canal, "item")
     url = f"{WEB}episodios/{episodio.archivo}"
-    publicado = datetime.fromisoformat(episodio.fecha).replace(hour=6, tzinfo=MADRID)
     _etiqueta(item, "title", episodio.titulo)
     _etiqueta(item, "description", _notas(episodio))
     _etiqueta(item, "enclosure", url=url, length=str(episodio.bytes), type="audio/mpeg")
     _etiqueta(item, "guid", f"podcast-semanal-{episodio.fecha}", isPermaLink="false")
-    _etiqueta(item, "pubDate", format_datetime(publicado))
+    _etiqueta(item, "pubDate", _publicado(episodio))
     _etiqueta(item, f"{{{ITUNES}}}duration", str(episodio.segundos))
 
 

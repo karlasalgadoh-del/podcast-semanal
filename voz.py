@@ -11,6 +11,9 @@ VOZ = "es-MX-DaliaNeural"
 BYTES_POR_SEGUNDO = 6_000  # el audio llega a 48 kilobits por segundo
 INTENTOS = 4
 ESPERA = 20
+PALABRAS_POR_MINUTO = 161  # medido en los dos primeros episodios
+MINUTOS_MAXIMOS = 19.5
+ACELERACION_MAXIMA = 10  # por ciento: más rápido sonaría forzado
 FALLOS = (edge_tts.exceptions.EdgeTTSException, aiohttp.ClientError, TimeoutError)
 
 
@@ -28,8 +31,15 @@ def duracion(tamano: int) -> int:
     return round(tamano / BYTES_POR_SEGUNDO)
 
 
+def ritmo(texto: str) -> str:
+    """Si el guion se pasa de 20 minutos, la voz habla un poco más rápido."""
+    minutos = len(texto.split()) / PALABRAS_POR_MINUTO
+    exceso = round((minutos / MINUTOS_MAXIMOS - 1) * 100)
+    return f"+{min(max(exceso, 0), ACELERACION_MAXIMA)}%"
+
+
 async def _sintetizar(texto: str) -> bytes:
-    trozos = edge_tts.Communicate(texto, VOZ).stream()
+    trozos = edge_tts.Communicate(texto, VOZ, rate=ritmo(texto)).stream()
     return b"".join([t["data"] async for t in trozos if t["type"] == "audio"])
 
 

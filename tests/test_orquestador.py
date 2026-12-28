@@ -1,5 +1,7 @@
 from datetime import UTC, datetime
 
+import pytest
+
 import orquestador
 from modelos import Carta, Enlace, Episodio, Noticia, Tema
 
@@ -37,3 +39,21 @@ def test_el_guion_lleva_los_cuatro_bloques_en_orden_y_el_aviso():
     posiciones = [guion.index(t) for t in ("AAA", "BBB", "CCC", "DDD")]
     assert posiciones == sorted(posiciones)
     assert "inteligencia artificial" in guion
+
+
+@pytest.mark.parametrize(
+    ("momento_utc", "esperada"),
+    [
+        (datetime(2027, 1, 3, 19, 17, tzinfo=UTC), "2027-01-04"),  # domingo por la tarde
+        (datetime(2027, 1, 3, 23, 30, tzinfo=UTC), "2027-01-04"),  # lunes de madrugada en España
+        (datetime(2027, 1, 4, 12, 0, tzinfo=UTC), "2027-01-04"),  # lunes con mucho retraso
+        (datetime(2027, 1, 5, 9, 0, tzinfo=UTC), "2027-01-04"),  # martes: no crea otro distinto
+    ],
+)
+def test_el_reloj_siempre_prepara_el_episodio_del_lunes(momento_utc, esperada):
+    assert orquestador.fecha_episodio(momento_utc, "schedule") == esperada
+
+
+def test_un_episodio_a_mano_lleva_la_fecha_de_hoy():
+    domingo = datetime(2027, 1, 3, 19, 0, tzinfo=UTC)
+    assert orquestador.fecha_episodio(domingo, "workflow_dispatch") == "2027-01-03"

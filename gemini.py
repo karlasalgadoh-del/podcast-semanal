@@ -2,6 +2,7 @@
 
 import json
 import time
+from collections import Counter
 from typing import Any, Protocol
 
 import requests
@@ -22,6 +23,10 @@ MODELOS = (
 PAUSA = 15
 PAUSA_FALLO = 3
 # Google se satura a ratos. Si fallan todos los modelos, se espera cada vez más (segundos).
+# Segundos que se espera una respuesta antes de probar otro modelo.
+LIMITE = 150
+# Un modelo que falla tantas veces pasa a ser el último en probarse.
+MAX_FALLOS = 2
 ESPERAS = (0, 60, 180, 300, 480, 600)
 
 Respuesta = dict[str, Any]
@@ -73,6 +78,7 @@ class Gemini:
             raise GeminiNoDisponible("Falta el secreto GEMINI_API_KEY en GitHub.")
         self._cabecera = {"x-goog-api-key": clave}
         self._url, self._modelos, self._esperas = url, modelos, esperas
+        self._fallos: Counter[str] = Counter()
 
     def preguntar(self, instrucciones: str, tarea: str, esquema: Respuesta) -> Respuesta:
         cuerpo = _cuerpo(instrucciones, tarea, esquema)
@@ -83,13 +89,18 @@ class Gemini:
                 return respuesta
         raise GeminiNoDisponible("Ningún modelo de Gemini respondió. Mira los avisos anteriores.")
 
+    def _por_orden(self) -> list[str]:
+        """Los mejores primero, salvo los que hoy están fallando."""
+        return sorted(self._modelos, key=lambda m: self._fallos[m] >= MAX_FALLOS)
+
     def _ronda(self, cuerpo: Respuesta) -> Respuesta | None:
         """Prueba los modelos uno a uno hasta que alguno contesta bien."""
-        for modelo in self._modelos:
+        for modelo in self._por_orden():
             respuesta = self._intentar(modelo, cuerpo)
             if respuesta is not None:
                 time.sleep(PAUSA)
                 return respuesta
+            self._fallos[modelo] += 1
             time.sleep(PAUSA_FALLO)
         return None
 
@@ -97,7 +108,7 @@ class Gemini:
         """Una pregunta a un modelo. Nunca escribe la clave ni el detalle del error."""
         direccion = f"{self._url}/v1beta/models/{modelo}:generateContent"
         try:
-            web = requests.post(direccion, json=cuerpo, headers=self._cabecera, timeout=300)
+            web = requests.post(direccion, json=cuerpo, headers=self._cabecera, timeout=LIMITE)
             web.raise_for_status()
             leida = _leer(web.json())
         except requests.RequestException as error:
