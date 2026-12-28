@@ -460,5 +460,975 @@
     "url": "https://www.expansion.com/economia/2026/12/18/deuda-modera-octubre-98-9-pib-aleja-maximos-septiembre.html"
    }
   ]
+ },
+ {
+  "fecha": "2026-12-28",
+  "titulo": "2026-12-28: carta de Buffett de 2023, mundo, México y España",
+  "carta": 2023,
+  "archivo": "2026-12-28.mp3",
+  "bytes": 7737408,
+  "segundos": 1290,
+  "fuentes": [
+   {
+    "nombre": "Carta de Warren Buffett del ejercicio 2023",
+    "url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf"
+   },
+   {
+    "nombre": "El País Internacional: Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
+    "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html"
+   },
+   {
+    "nombre": "Deutsche Welle: Trump rebaja las expectativas sobre una intervención en Cuba",
+    "url": "https://www.dw.com/es/trump-rebaja-las-expectativas-sobre-una-intervención-en-cuba/a-80293237?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "France 24: Trump rebaja las expectativas de una intervención militar en Cuba y destaca que la isla no tiene petróleo",
+    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-rebaja-las-expectativas-de-una-intervenci%C3%B3n-militar-en-cuba-y-destaca-que-la-isla-no-tiene-petr%C3%B3leo"
+   },
+   {
+    "nombre": "El País Internacional: Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
+    "url": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html"
+   },
+   {
+    "nombre": "El País Internacional: Estados Unidos lanza un “ataque de precisión” contra Cuba",
+    "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html"
+   },
+   {
+    "nombre": "France 24: ¿Sería legal un ataque militar de Estados Unidos contra Cuba?",
+    "url": "https://www.france24.com/es/video/20261227-ser%C3%ADa-legal-un-ataque-militar-de-estados-unidos-contra-cuba"
+   },
+   {
+    "nombre": "El País Internacional: Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
+    "url": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html"
+   },
+   {
+    "nombre": "France 24: En directo: \"Tenemos la oportunidad de liberar a Cuba\": Trump a 'Fox' en plena tensión con La Habana",
+    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba"
+   },
+   {
+    "nombre": "El País Internacional: La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
+    "url": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html"
+   },
+   {
+    "nombre": "El País Internacional: Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
+    "url": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html"
+   },
+   {
+    "nombre": "France 24: Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
+    "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar"
+   },
+   {
+    "nombre": "The Guardian: Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+    "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond"
+   },
+   {
+    "nombre": "The Guardian: US launches ‘precision strike’ against Cuba, Trump says",
+    "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration"
+   },
+   {
+    "nombre": "BBC News: Why has the US struck Cuba and what do we know so far?",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nombre": "BBC News: Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+    "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nombre": "El País Internacional: Rupturas, misiles y amenazas: casi siete décadas de hostilidades entre Cuba y Estados Unidos",
+    "url": "https://elpais.com/us/2026-12-28/rupturas-misiles-y-amenazas-casi-siete-decadas-de-hostilidades-entre-cuba-y-estados-unidos.html"
+   },
+   {
+    "nombre": "El País Internacional: López Obrador reaparece para advertir a Trump: “No cometa el error de ordenar la invasión a Cuba”",
+    "url": "https://elpais.com/mexico/2026-12-28/lopez-obrador-reaparece-para-advertir-a-trump-no-cometa-el-error-de-ordenar-la-invasion-a-cuba.html"
+   },
+   {
+    "nombre": "The Guardian: ‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+    "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+   },
+   {
+    "nombre": "France 24: Estados Unidos moviliza más de 20 aeronaves cerca de Cuba y aumenta la tensión en el Caribe",
+    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-estados-unidos-moviliza-m%C3%A1s-de-20-aeronaves-cerca-de-cuba-y-aumenta-la-tensi%C3%B3n-en-el-caribe"
+   },
+   {
+    "nombre": "BBC News: US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nombre": "France 24: Las opciones de Trump frente a Cuba: ¿retórica, mayor presión o intervención?",
+    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ret%C3%B3rica-mayor-presi%C3%B3n-o-intervenci%C3%B3n-las-opciones-de-trump-frente-a-cuba"
+   },
+   {
+    "nombre": "France 24: Cuba, bajo presión: ¿qué significan los movimientos militares de EE. UU.?",
+    "url": "https://www.france24.com/es/video/20261226-cuba-bajo-presi%C3%B3n-qu%C3%A9-significan-los-movimientos-militares-de-ee-uu"
+   },
+   {
+    "nombre": "BBC News: Why are tensions high between the US and Cuba right now?",
+    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nombre": "France 24: Orlando J. Pérez: \"Los movimientos militares de EE. UU. cerca a cuba hay que tomarlos en serio\"",
+    "url": "https://www.france24.com/es/video/20261226-orlando-j-p%C3%A9rez-los-movimientos-militares-de-ee-uu-cerca-a-cuba-hay-que-tomarlos-en-serio"
+   },
+   {
+    "nombre": "France 24: En directo: \"No va a haber rendición, ni sorpresas\", dice el presidente de Cuba ante las advertencias de Trump",
+    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington"
+   },
+   {
+    "nombre": "El País Internacional: De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
+    "url": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html"
+   },
+   {
+    "nombre": "France 24: Marco Rubio y Cuba: una obsesión personal que puede definir sus aspiraciones a la Casa Blanca",
+    "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261225-marco-rubio-y-cuba-una-obsesi%C3%B3n-personal-que-puede-catapultar-sus-aspiraciones-a-la-casa-blanca"
+   },
+   {
+    "nombre": "France 24: China advierte a Trump que ponga fin a sus “amenazas” contra el Gobierno de Cuba",
+    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261225-china-advierte-a-trump-que-ponga-fin-a-sus-amenazas-contra-el-gobierno-de-cuba"
+   },
+   {
+    "nombre": "Naciones Unidas: Guterres pide convertir la tregua de Navidad en un alto el fuego en Ucrania",
+    "url": "https://news.un.org/feed/view/es/story/2026/12/1542330"
+   },
+   {
+    "nombre": "France 24: Ucrania celebra la Navidad bajo una tregua marcada por la desconfianza",
+    "url": "https://www.france24.com/es/video/20261226-ucrania-celebra-la-navidad-bajo-una-tregua-marcada-por-la-desconfianza"
+   },
+   {
+    "nombre": "Deutsche Welle: Termina la tregua por Navidad entre Ucrania y Rusia",
+    "url": "https://www.dw.com/es/termina-la-tregua-por-navidad-entre-ucrania-y-rusia/a-80296506?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "France 24: Ucrania y Rusia se acusan mutuamente de violar el cese el fuego de Navidad",
+    "url": "https://www.france24.com/es/video/20261225-ucrania-y-rusia-se-acusan-mutuamente-de-violar-el-cese-el-fuego-de-navidad"
+   },
+   {
+    "nombre": "Deutsche Welle: Tregua de Navidad en Ucrania: un respiro breve con expectativas bajas",
+    "url": "https://www.dw.com/es/tregua-de-navidad-en-ucrania-un-respiro-breve-con-expectativas-bajas/a-80289718?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "El País Internacional: Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
+    "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html"
+   },
+   {
+    "nombre": "France 24: Guerra en Ucrania: Rusia ataca Kiev una hora después de que terminara la tregua navideña",
+    "url": "https://www.france24.com/es/video/20261226-guerra-en-ucrania-rusia-ataca-kiev-una-hora-despu%C3%A9s-de-que-terminara-la-tregua-navide%C3%B1a"
+   },
+   {
+    "nombre": "El País Internacional: Rusia reanuda los bombardeos sobre Ucrania tras concluir la primera fase de tregua navideña",
+    "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html"
+   },
+   {
+    "nombre": "France 24: En directo: Kiev sufre ataque con misiles balísticos tras el fin de la tregua navideña con Rusia, afirma alcalde",
+    "url": "https://www.france24.com/es/europa/20261225-en-directo-el-jefe-de-la-otan-califica-la-violaci%C3%B3n-del-espacio-a%C3%A9reo-de-finlandia-de-peligrosa"
+   },
+   {
+    "nombre": "El País Internacional: Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
+    "url": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html"
+   },
+   {
+    "nombre": "Deutsche Welle: Ucrania y Rusia: la tregua navideña se mantiene pese a incidentes",
+    "url": "https://www.dw.com/es/ucrania-y-rusia-la-tregua-navideña-se-mantiene-pese-a-incidentes/a-80293706?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "France 24: Empieza tregua Rusia-Ucrania con pocas expectativas de que se cumpla",
+    "url": "https://www.france24.com/es/video/20261224-empieza-tregua-rusia-ucrania-con-pocas-expectativas-de-que-se-cumpla"
+   },
+   {
+    "nombre": "Deutsche Welle: Ucrania y Rusia se acusan mutuamente de violar la tregua",
+    "url": "https://www.dw.com/es/ucrania-y-rusia-se-acusan-mutuamente-de-violar-la-tregua/a-80292340?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "France 24: Guerra en Ucrania: comienza una frágil tregua navideña tras una jornada de mortíferos ataques rusos",
+    "url": "https://www.france24.com/es/europa/20261224-guerra-en-ucrania-comienza-una-fr%C3%A1gil-tregua-navide%C3%B1a-tras-una-jornada-de-mort%C3%ADferos-ataques-rusos"
+   },
+   {
+    "nombre": "France 24: Zelenski arremete contra Rusia por ataques contra Ucrania horas antes de la tregua navideña",
+    "url": "https://www.france24.com/es/video/20261223-zelenski-arremete-contra-rusia-por-ataques-contra-ucrania-horas-antes-de-la-tregua-navide%C3%B1a"
+   },
+   {
+    "nombre": "France 24: Ataques con misiles rusos contra Ucrania dejaron al menos 20 muertos horas antes del alto el fuego navideño",
+    "url": "https://www.france24.com/es/europa/20261223-en-directo-zelenski-arremete-contra-la-est%C3%BApida-maldad-de-rusia-tras-una-oleada-de-ataques-previa-al-alto-el-fuego"
+   },
+   {
+    "nombre": "France 24: Ucrania: un muerto y miles de edificios sin calefacción en Kiev tras nuevos ataques rusos",
+    "url": "https://www.france24.com/es/europa/20261226-ucrania-miles-de-edificios-sin-calefacci%C3%B3n-en-kiev-tras-la-reanudaci%C3%B3n-de-los-ataques-rusos"
+   },
+   {
+    "nombre": "Deutsche Welle: Ataques rusos dejan cuatro muertos y 20 heridos en Ucrania",
+    "url": "https://www.dw.com/es/ataques-rusos-dejan-cuatro-muertos-y-20-heridos-en-ucrania/a-80297390?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "The Guardian: Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+    "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+   },
+   {
+    "nombre": "The Guardian: Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+    "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+   },
+   {
+    "nombre": "The Guardian: Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+    "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+   },
+   {
+    "nombre": "France 24: La UE y los líderes europeos respaldan el llamamiento de Ucrania a una tregua continua hasta el 8 de enero",
+    "url": "https://www.france24.com/es/europa/20261224-la-ue-y-los-l%C3%ADderes-europeos-respaldan-el-llamamiento-de-ucrania-a-una-tregua-continua-hasta-el-8-de-enero"
+   },
+   {
+    "nombre": "Deutsche Welle: Zelenski propone extender hasta el 7 de enero la tregua de 48 horas",
+    "url": "https://www.dw.com/es/zelenski-propone-extender-hasta-el-7-de-enero-la-tregua-de-48-horas/a-80292065?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "BBC News: Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nombre": "The Guardian: Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+    "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+   },
+   {
+    "nombre": "France 24: Ucrania celebra la Navidad entre alertas aéreas y amenazas de ataques rusos",
+    "url": "https://www.france24.com/es/video/20261222-ucrania-celebra-la-navidad-entre-alertas-a%C3%A9reas-y-amenazas-de-ataques-rusos"
+   },
+   {
+    "nombre": "The Guardian: Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+    "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+   },
+   {
+    "nombre": "BBC News: Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nombre": "France 24: ¿Qué implican los nuevos ataques de Israel contra Líbano bajo el nuevo Gobierno de Eisenkot?",
+    "url": "https://www.france24.com/es/video/20261227-qu%C3%A9-implican-los-nuevos-ataques-de-israel-contra-l%C3%ADbano-bajo-el-nuevo-gobierno-de-eisenkot"
+   },
+   {
+    "nombre": "France 24: Israel mata a un comandante militar de Hezbolá en un ataque en Líbano y Beirut denuncia una escalada",
+    "url": "https://www.france24.com/es/medio-oriente/20261227-israel-mata-a-un-comandante-militar-de-hezbol%C3%A1-en-un-ataque-en-l%C3%ADbano-y-beirut-denuncia-una-escalada"
+   },
+   {
+    "nombre": "France 24: Hezbolá promete respuesta \"más allá de Líbano\" tras la muerte de Abu Issa en ataque israelí",
+    "url": "https://www.france24.com/es/video/20261227-hezbol%C3%A1-promete-ataques-m%C3%A1s-all%C3%A1-de-l%C3%ADbano-tras-asesinato-por-parte-de-israel-de-abu-issa"
+   },
+   {
+    "nombre": "El País Internacional: Hezbolá entierra en medio de una demostración de fuerza a su jefe militar, asesinado por Israel",
+    "url": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html"
+   },
+   {
+    "nombre": "BBC News: Funeral held for Hezbollah commander killed in Israeli strike",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nombre": "Deutsche Welle: Presidente libanés denuncia “escalada peligrosa” tras ataque israelí",
+    "url": "https://www.dw.com/es/presidente-libanés-denuncia-escalada-peligrosa-tras-ataque-israelí/a-80300740?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "The Guardian: Hezbollah says top commander killed in Israeli strike near Beirut",
+    "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+   },
+   {
+    "nombre": "Deutsche Welle: Hezbolá confirma muerte de un alto comandante en un ataque israelí",
+    "url": "https://www.dw.com/es/hezbolá-confirma-muerte-de-un-alto-comandante-en-un-ataque-israelí/a-80299562?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "El País Internacional: Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut",
+    "url": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html"
+   },
+   {
+    "nombre": "France 24: Israel asegura haber atacado al jefe del Estado Mayor de Hezbolá en un bombardeo cerca de Beirut",
+    "url": "https://www.france24.com/es/medio-oriente/20261226-israel-atac%C3%B3-y-elimin%C3%B3-al-jefe-del-estado-mayor-de-hezbol%C3%A1-en-un-bombardeo-cerca-de-beirut"
+   },
+   {
+    "nombre": "The Guardian: Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+    "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+   },
+   {
+    "nombre": "BBC News: 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+    "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nombre": "France 24: Israel retoma ataques contra Líbano y mata a jefe del Estado Mayor de Hezbolá",
+    "url": "https://www.france24.com/es/video/20261227-israel-retoma-ataques-contra-l%C3%ADbano-y-mata-a-jefe-del-estado-mayor-de-hezbol%C3%A1"
+   },
+   {
+    "nombre": "BBC News: Beirut flights to resume after street protests stopped air travel",
+    "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nombre": "France 24: Simpatizantes de Hezbolá retoman las protestas y bloquean la vía al aeropuerto de Beirut",
+    "url": "https://www.france24.com/es/medio-oriente/20261226-simpatizantes-de-hezbol%C3%A1-retoman-las-protestas-y-bloquean-la-v%C3%ADa-al-aeropuerto-de-beirut"
+   },
+   {
+    "nombre": "France 24: Estados Unidos y China prorrogan su tregua arancelaria hasta julio de 2027",
+    "url": "https://www.france24.com/es/video/20261224-estados-unidos-y-china-prorrogan-su-tregua-arancelaria-hasta-julio-de-2027"
+   },
+   {
+    "nombre": "El País Internacional: China amenaza a Estados Unidos con nuevas represalias pese a prorrogar la tregua comercial",
+    "url": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html"
+   },
+   {
+    "nombre": "Deutsche Welle: Estados Unidos y China extienden su tregua arancelaria por seis meses",
+    "url": "https://www.dw.com/es/estados-unidos-y-china-extienden-su-tregua-arancelaria-por-seis-meses/a-80290278?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "El País Internacional: Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
+    "url": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html"
+   },
+   {
+    "nombre": "Deutsche Welle: China prevé \"caos\" si Trump firma la ley de restricción de chips",
+    "url": "https://www.dw.com/es/china-prevé-caos-si-trump-firma-la-ley-de-restricción-de-chips/a-80296674?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "Deutsche Welle: Trump descarta vetar proyecto que restringe las exportaciones de chips",
+    "url": "https://www.dw.com/es/trump-descarta-vetar-proyecto-que-restringe-las-exportaciones-de-chips/a-80293708?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "El País Internacional: Trump firmará la ley que restringe el comercio de chips para inteligencia artificial con China",
+    "url": "https://elpais.com/us/2026-12-24/trump-asegura-que-firmara-la-ley-que-restringe-el-comercio-de-chips-para-inteligencia-artificial-con-china.html"
+   },
+   {
+    "nombre": "BBC News: US and China agree to extend trade truce by six months",
+    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nombre": "The Guardian: US and China agree to extend trade truce for another six months",
+    "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+   },
+   {
+    "nombre": "El País Internacional: China exhibe su control sobre las materias primas estratégicas para fabricar chips multando a dos empresas de Japón",
+    "url": "https://elpais.com/internacional/2026-12-23/china-exhibe-su-control-sobre-las-materias-primas-estrategicas-para-fabricar-chips-multando-a-dos-empresas-niponas.html"
+   },
+   {
+    "nombre": "Deutsche Welle: EE. UU. endurece los controles sobre la exportación de chips a China",
+    "url": "https://www.dw.com/es/ee-uu-endurece-los-controles-sobre-la-exportación-de-chips-a-china/a-80275046?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "BBC News: Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nombre": "El País Internacional: La Lista Estudiantil de Serbia elige a un exgobernador del banco central como candidato a primer ministro",
+    "url": "https://elpais.com/internacional/2026-12-23/la-lista-estudiantil-de-serbia-elige-a-un-exgobernador-del-banco-central-como-candidato-a-primer-ministro.html"
+   },
+   {
+    "nombre": "El País Internacional: El candidato de la Lista Estudiantil arrasa en las presidenciales de Serbia",
+    "url": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html"
+   },
+   {
+    "nombre": "BBC News: Serbia's student-led movement declares victory in presidential election",
+    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nombre": "The Guardian: Political newcomer Saičić declares victory in Serbia’s presidential election",
+    "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+   },
+   {
+    "nombre": "France 24: Serbia va a las urnas con candidato de la Lista de Estudiantes como favorito",
+    "url": "https://www.france24.com/es/video/20261227-serbia-va-a-las-urnas-con-candidato-de-la-lista-de-estudiantes-como-favorito"
+   },
+   {
+    "nombre": "France 24: El candidato de los estudiantes arrasa en las presidenciales de Serbia, según primeras proyecciones",
+    "url": "https://www.france24.com/es/europa/20261227-serbia-celebra-elecciones-presidenciales-en-medio-de-una-transici%C3%B3n-pol%C3%ADtica-y-con-baja-participaci%C3%B3n"
+   },
+   {
+    "nombre": "France 24: Serbia vota en unas presidenciales marcadas por el impulso estudiantil",
+    "url": "https://www.france24.com/es/video/20261227-serbia-vota-en-unas-presidenciales-marcadas-por-el-impulso-estudiantil"
+   },
+   {
+    "nombre": "Deutsche Welle: Dejan Soskic, candidato a primer ministro en Serbia",
+    "url": "https://www.dw.com/es/dejan-soskic-candidato-a-primer-ministro-en-serbia/a-80288045?maca=spa-rss-sp-all-1122-xml-mrss"
+   },
+   {
+    "nombre": "El País Internacional: La nueva Serbia hace limpieza con la detención del alcalde de Belgrado y un ex primer ministro por fraude fiscal y corrupción",
+    "url": "https://elpais.com/internacional/2026-12-22/la-nueva-serbia-hace-limpieza-con-la-detencion-del-alcalde-de-belgrado-y-un-ex-primer-ministro-por-fraude-fiscal-y-corrupcion.html"
+   },
+   {
+    "nombre": "El Financiero: México defiende la no intervención: Claudia Sheinbaum rechaza amenaza de EU sobre Cuba",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/28/mexico-defiende-la-no-intervencion-claudia-sheinbaum-rechaza-amenaza-de-eu-sobre-cuba/"
+   },
+   {
+    "nombre": "El Economista: México rechaza una intervención militar en Cuba; Sheinbaum y AMLO llaman a privilegiar el diálogo",
+    "url": "https://www.eleconomista.com.mx/politica/mexico-rechaza-intervencion-militar-cuba-sheinbaum-amlo-llaman-privilegiar-dialogo-20261227-850854.html"
+   },
+   {
+    "nombre": "El Universal: Sheinbaum refrenda defensa de la autodeterminación de Cuba; México rechaza cualquier intervención militar",
+    "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-refrenda-defensa-de-la-autodeterminacion-de-cuba-mexico-rechaza-cualquier-intervencion-militar/"
+   },
+   {
+    "nombre": "El Financiero: México fija postura ante tensiones entre Cuba y EU: rechaza amenazas e intervención militar",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/27/mexico-fija-postura-ante-tensiones-entre-cuba-y-eu-rechaza-intervencion-militar/"
+   },
+   {
+    "nombre": "El Economista: México respalda la soberanía de Cuba y rechaza una eventual intervención militar de Estados Unidos",
+    "url": "https://www.eleconomista.com.mx/politica/mexico-respalda-soberania-cuba-rechaza-eventual-intervencion-militar-estados-unidos-20261227-850827.html"
+   },
+   {
+    "nombre": "El País México: Sheinbaum arremete contra la amenaza de invasión de Estados Unidos a Cuba y condena el cerco: “No se puede castigar a un pueblo así”",
+    "url": "https://elpais.com/mexico/2026-12-23/sheinbaum-reitera-su-rechazo-a-que-estados-unidos-entre-en-cuba-defendemos-la-no-intervencion-porque-asi-debe-ser.html"
+   },
+   {
+    "nombre": "La Jornada: Rotundo no de Sheinbaum a intervención militar en Cuba",
+    "url": "https://www.jornada.com.mx/2026/12/22/politica/005n1pol?partner=rss"
+   },
+   {
+    "nombre": "El Financiero: Comisión Nacional Antimonopolio condiciona fusión de Viva y Volaris: ¿Qué requisitos puso a las aerolíneas?",
+    "url": "https://www.elfinanciero.com.mx/empresas/2026/12/23/comision-nacional-autimonopolio-condiciona-fusion-de-viva-y-volaris-que-requisitos-puso-a-las-aerolineas/"
+   },
+   {
+    "nombre": "La Jornada: La comisión antimonopolio aprueba fusión Viva-Volaris",
+    "url": "https://www.jornada.com.mx/2026/12/22/economia/016n2eco?partner=rss"
+   },
+   {
+    "nombre": "El Economista: Autoriza comisión antimonopolio la concentración de Volaris y Viva, SHCP actualiza IEPS",
+    "url": "https://www.eleconomista.com.mx/videos/autoriza-comision-antimonopolio-concentracion-volaris-viva-shcp-actualiza-ieps-20261223-850422.html"
+   },
+   {
+    "nombre": "El Financiero: México aprueba fusión de Viva Aerobus y Volaris: Precio por asiento deberá ser el más bajo de América",
+    "url": "https://www.elfinanciero.com.mx/empresas/2026/12/22/mexico-aprueba-fusion-de-viva-aerobus-y-volaris-con-condiciones/"
+   },
+   {
+    "nombre": "El Financiero: ¿Vuelos más baratos que el resto de América? Las condiciones para la fusión de Viva Aerobus y Volaris",
+    "url": "https://www.elfinanciero.com.mx/empresas/2026/12/22/que-condiciones-puso-mexico-a-viva-aerobus-y-volaris-para-su-fusion/"
+   },
+   {
+    "nombre": "Expansión México: Viva y Volaris aceptan condiciones de la Comisión Antimonopolios para evitar que su fusión encarezca los vuelos",
+    "url": "https://expansion.mx/empresas/2026/12/22/subiran-vuelos-viva-volaris-fusion-condiciones"
+   },
+   {
+    "nombre": "El País México: El Gobierno mexicano aprueba la fusión de Volaris con Viva Aerobus con el compromiso de mantener precios bajos",
+    "url": "https://elpais.com/mexico/economia/2026-12-22/el-gobierno-mexicano-aprueba-la-fusion-de-volaris-con-viva-aerobus-con-el-compromiso-de-mantener-precios-bajos.html"
+   },
+   {
+    "nombre": "El Economista: Comisión Antimonopolio advierte grandes multas a Viva y Volaris si incumplen condiciones de fusión",
+    "url": "https://www.eleconomista.com.mx/empresas/comision-antimonopolio-advierte-grandes-multas-viva-volaris-incumplen-condiciones-fusion-20261222-850271.html"
+   },
+   {
+    "nombre": "Expansión México: La Comisión Antimonopolio autoriza fusión de Viva y Volaris, pero con condiciones para contener su poder de mercado",
+    "url": "https://expansion.mx/empresas/2026/12/22/cna-aprueba-fusion-viva-volaris-impone-medidas"
+   },
+   {
+    "nombre": "El Economista: Explicador: ¿Qué implica (en teoría) la fusión de Volaris y Viva Aerobus para los pasajeros?",
+    "url": "https://www.eleconomista.com.mx/explicadores/fusion-viva-aerobus-volaris-explicada-20261223-850478.html"
+   },
+   {
+    "nombre": "La Jornada: Aprueba la CNA con candados la fusión entre Volaris y Viva",
+    "url": "https://www.jornada.com.mx/2026/12/23/economia/019n2eco?partner=rss"
+   },
+   {
+    "nombre": "El Financiero: Viva y Volaris pagarán al auditor externo que vigilará su fusión: ¿Qué pasa si incumplen las condiciones?",
+    "url": "https://www.elfinanciero.com.mx/empresas/2026/12/22/viva-y-volaris-pagaran-al-auditor-externo-que-vigilara-su-fusion-que-pasa-si-incumplen-las-condiciones/"
+   },
+   {
+    "nombre": "El Economista: Organizaciones sindicales fijan posturas tras condiciones laborales por fusión Viva-Volaris",
+    "url": "https://www.eleconomista.com.mx/empresas/organizaciones-sindicales-fijan-posturas-condiciones-laborales-fusion-viva-volaris-20261222-850282.html"
+   },
+   {
+    "nombre": "El Economista: La CNA condiciona fusión Viva-Volaris a contención de precios y preservación de empleos",
+    "url": "https://www.eleconomista.com.mx/empresas/cna-condiciona-fusion-viva-volaris-contencion-precios-preservacion-empleos-20261222-850267.html"
+   },
+   {
+    "nombre": "El País México: La reforma a los seguros de gastos médicos: las claves de las nuevas disposiciones en México",
+    "url": "https://elpais.com/mexico/2026-12-24/la-reforma-a-los-seguros-de-gastos-medicos-las-claves-de-las-nuevas-disposiciones-en-mexico.html"
+   },
+   {
+    "nombre": "La Jornada: Entra en vigor reforma de seguros de gastos médicos",
+    "url": "https://www.jornada.com.mx/2026/12/24/politica/011n2pol?partner=rss"
+   },
+   {
+    "nombre": "El Economista: Monreal anuncia entrada en vigor de reforma a seguros de gastos médicos: Estos son los cambios",
+    "url": "https://www.eleconomista.com.mx/politica/monreal-anuncia-entrada-vigor-reforma-seguros-gastos-medicos-son-cambios-20261223-850493.html"
+   },
+   {
+    "nombre": "El Universal: Publican decreto sobre seguros de gastos médicos en DOF; \"es una buena noticia para más de 14 millones de usuarios\": Monreal",
+    "url": "https://www.eluniversal.com.mx/nacion/publican-decreto-sobre-seguros-de-gastos-medicos-en-dof-es-una-buena-noticia-para-mas-de-14-millones-de-usuarios-monreal/"
+   },
+   {
+    "nombre": "Expansión México: Reforma a los seguros de gastos médicos ya es ley; portabilidad deberá esperar reglamentación secundaria",
+    "url": "https://expansion.mx/economia/2026/12/23/reforma-a-los-seguros-de-gastos-medicos-ya-es-ley-portabilidad-debera-esperar-leyes-secundarias"
+   },
+   {
+    "nombre": "INEGI: Índice Nacional de Precios al Consumidor (INPC). Base 2ª Quincena Julio 2018. Actualización de Canasta y Ponderadores 2024",
+    "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11537"
+   },
+   {
+    "nombre": "El Universal: Jitomate dispara la inflación en México; Hacienda atribuye alza de precios a factores comerciales con EU",
+    "url": "https://www.eluniversal.com.mx/cartera/jitomate-dispara-la-inflacion-en-mexico-hacienda-atribuye-alza-de-precios-a-factores-comerciales-con-eu/"
+   },
+   {
+    "nombre": "El Financiero: Inflación en México, el ‘grinch’ de Navidad: Se dispara a 4.68% en diciembre por jitomate carísimo",
+    "url": "https://www.elfinanciero.com.mx/economia/2026/12/23/inflacion-en-mexico-el-grinch-de-navidad-se-dispara-a-468-en-diciembre-por-jitomate-carisimo/"
+   },
+   {
+    "nombre": "Expansión México: Inflación en México es moderada, dice Hacienda; acuerda con supermercados vender jitomate a precio de productor",
+    "url": "https://expansion.mx/economia/2026/12/24/inflacion-en-mexico-es-moderada-dice-hacienda-acuerda-con-supermercados-vender-jitomate-a-precio-de-productor"
+   },
+   {
+    "nombre": "El País México: La inflación en México se dispara a 4,68% por el alza de los productos del campo",
+    "url": "https://elpais.com/mexico/economia/2026-12-23/la-inflacion-en-mexico-se-dispara-a-468-por-el-alza-de-los-productos-del-campo.html"
+   },
+   {
+    "nombre": "El Universal: Grecia Quiroz busca la gubernatura de Michoacán en 2027 por la vía independiente; asegura que no pactará con partidos",
+    "url": "https://www.eluniversal.com.mx/estados/grecia-quiroz-busca-la-gubernatura-de-michoacan-en-2027-por-la-via-independiente-asegura-que-no-pactara-con-partidos/"
+   },
+   {
+    "nombre": "El Financiero: Grecia Quiroz inicia registro como candidata independiente: ‘Michoacán ya no le cree a los de siempre’",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/24/grecia-quiroz-inicia-registro-como-candidata-independiente-michoacan-ya-no-le-cree-a-los-de-siempre/"
+   },
+   {
+    "nombre": "El Universal: Máynez respalda a Grecia Quiroz tras registrarse como candidata a Michoacán; \"en el último año ha enfrentado múltiples retos\"",
+    "url": "https://www.eluniversal.com.mx/nacion/maynez-respalda-a-grecia-quiroz-tras-registrarse-como-candidata-a-michoacan-en-el-ultimo-ano-ha-enfrentado-multiples-retos/"
+   },
+   {
+    "nombre": "El Economista: Grecia Quiroz buscará ser candidata a gobernadora de Michoacán",
+    "url": "https://www.eleconomista.com.mx/politica/grecia-quiroz-buscara-candidata-gobernadora-michoacan-20261224-850670.html"
+   },
+   {
+    "nombre": "El País México: Grecia Quiroz da el primer paso para disputar Michoacán por la vía independiente",
+    "url": "https://elpais.com/mexico/2026-12-24/grecia-quiroz-da-el-primer-paso-para-disputar-michoacan-por-la-via-independiente.html"
+   },
+   {
+    "nombre": "El Financiero: Grecia Quiroz anunciará candidatura por Michoacán en Nochebuena: ‘Vamos a estar visitando a las estrellas’",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/23/grecia-quiroz-anunciara-candidatura-de-michoacan-en-nochebuena-vamos-a-estar-visitando-a-las-estrellas/"
+   },
+   {
+    "nombre": "El Mundo: Feijóo y Abascal sellan su hermandad en la Mesa del Congreso con Álvarez de Toledo presidenta y Pepa Millán de número dos",
+    "url": "https://www.elmundo.es/espana/2026/12/23/6b2b8e5de4d4d8376b8b45ae.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
+    "url": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html"
+   },
+   {
+    "nombre": "Expansión: Arranca la XVI legislatura de la democracia con la constitución de las Cortes que presidirán Cayetana Álvarez de Toledo y Pedro Rollán",
+    "url": "https://www.expansion.com/economia/2026/12/23/arranca-xvi-legislatura-democracia-constitucion-cortes-presidiran-cayetana-alvarez-toledo-pedro-rollan.html"
+   },
+   {
+    "nombre": "El Mundo: Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán repetirá en el Senado",
+    "url": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html"
+   },
+   {
+    "nombre": "El País España: Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
+    "url": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Feijóo dice que la negociación con Vox avanza tras el acuerdo en Congreso y Senado: \"El primer hito lo hemos cumplido\"",
+    "url": "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html"
+   },
+   {
+    "nombre": "El País España: Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
+    "url": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html"
+   },
+   {
+    "nombre": "La Vanguardia: Abascal garantiza la investidura de Feijóo e insiste en el acuerdo programático",
+    "url": "https://www.lavanguardia.com/politica/20261222/11714995/abascal-garantiza-investidura-feijoo-e-insiste-acuerdo-programatico.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Abascal da por hecha la investidura de Feijóo y cree PP y Vox podrían llegar a las consultas con el Rey sin acuerdo",
+    "url": "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html"
+   },
+   {
+    "nombre": "El Mundo: \"La investidura está hecha\": Abascal garantiza su apoyo a Feijóo pero mantiene en el aire la \"posición de Vox después\"",
+    "url": "https://www.elmundo.es/espana/2026/12/22/6b2a6903fc6c83bb198b45c6.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Feijóo apuesta por Cayetana Álvarez de Toledo para presidir el Congreso y Pedro Rollán repetirá en el Senado",
+    "url": "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html"
+   },
+   {
+    "nombre": "Expansión: Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán el Senado",
+    "url": "https://www.expansion.com/economia/2026/12/22/cayetana-alvarez-toledo-presidira-congreso-pedro-rollan-senado.html"
+   },
+   {
+    "nombre": "La Vanguardia: Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán estará al frente del Senado",
+    "url": "https://www.lavanguardia.com/politica/20261222/11714868/alvarez-toledo-presidira-congreso-rollan-senado.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: El Rey abre la ronda de consultas con los partidos para la investidura de Feijóo, en plenas negociaciones con Vox",
+    "url": "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html"
+   },
+   {
+    "nombre": "El Mundo: Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
+    "url": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html"
+   },
+   {
+    "nombre": "La Vanguardia: Feijóo pide a los partidos que no irán a consultas que “reconsideren” su plante al Rey",
+    "url": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html"
+   },
+   {
+    "nombre": "El Mundo: Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
+    "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html"
+   },
+   {
+    "nombre": "La Vanguardia: El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno",
+    "url": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html"
+   },
+   {
+    "nombre": "El País España: El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
+    "url": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Pedro Rollán, reelegido presidente del Senado con la mayoría absoluta del PP y el apoyo de Vox",
+    "url": "https://www.europapress.es/nacional/noticia-pedro-rollan-reelegido-presidente-senado-mayoria-absoluta-pp-apoyo-vox-20261223130444.html"
+   },
+   {
+    "nombre": "El Mundo: El PP presidirá el Congreso y el Senado tras cerrar su primer acuerdo con Vox, mientras siguen buscando \"puntos de encuentro en lo referido al Ejecutivo\"",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b2929d1fdddffd9628b45a5.html"
+   },
+   {
+    "nombre": "La Vanguardia: El PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox",
+    "url": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Torró reprocha el \"cinismo\" de Feijóo por atribuir \"mala educación\" a los partidos ausentes en la ronda con el Rey",
+    "url": "https://www.europapress.es/nacional/noticia-torro-reprocha-cinismo-feijoo-atribuir-mala-educacion-partidos-ausentes-ronda-rey-20261228105035.html"
+   },
+   {
+    "nombre": "La Vanguardia: PP y Vox acelerarán las negociaciones tras la ronda de consultas del Rey",
+    "url": "https://www.lavanguardia.com/politica/20261228/11717720/pp-vox-aceleraran-negociaciones-ronda-consultas-rey.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Feijóo pide a las formaciones que no irán a la ronda del Rey que reconsideren: \"No hay épica en la desconsideración\"",
+    "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-formaciones-no-iran-ronda-rey-reconsideren-no-hay-epica-desconsideracion-20261227111158.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
+    "url": "https://www.europapress.es/nacional/noticia-adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo-20261224124447.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura",
+    "url": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html"
+   },
+   {
+    "nombre": "El Mundo: Vox constituye por primera vez un grupo parlamentario propio en el Senado con Alba Moreno como portavoz",
+    "url": "https://www.elmundo.es/espana/2026/12/23/6b2bf2b0e9cf4a9d528b45b1.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: El Congreso concluye la acreditación de diputados electos, con Feijóo, Abascal, Colau y Rufián entre los últimos",
+    "url": "https://www.europapress.es/nacional/noticia-congreso-concluye-acreditacion-diputados-electos-feijoo-abascal-colau-rufian-ultimos-20261222182844.html"
+   },
+   {
+    "nombre": "La Vanguardia: PP y Vox dejan “para el final” las cuestiones difíciles tras lograr el pacto en Congreso y Senado",
+    "url": "https://www.lavanguardia.com/politica/20261222/11714415/pp-vox-dejan-final-cuestiones-dificiles-lograr-pacto-congreso-senado.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Gobierno, PP y Vox retoman este martes la negociación para el traspaso de poderes entre choques y reproches mutuos",
+    "url": "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-retoman-martes-negociacion-traspaso-poderes-choques-reproches-mutuos-20261222081549.html"
+   },
+   {
+    "nombre": "La Vanguardia: El Rey inicia con UPN la ronda de consultas para proponer candidato a la presidencia",
+    "url": "https://www.lavanguardia.com/politica/20261228/11718064/rey-inicia-upn-ronda-consultas-proponer-candidato-presidencia.html"
+   },
+   {
+    "nombre": "La Vanguardia: Felipe VI, once consultas y tres presidentes",
+    "url": "https://www.lavanguardia.com/politica/20261228/11717703/felipe-vi-once-consultas-tres-presidentes.html"
+   },
+   {
+    "nombre": "El Mundo: La ronda del Rey arranca hoy sin suspense: Feijóo será el elegido mientras Vox dilucida si se sentará en el Consejo de Ministros",
+    "url": "https://www.elmundo.es/espana/2026/12/28/6b3155ee21efa0dc578b45a3.html"
+   },
+   {
+    "nombre": "El País España: El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
+    "url": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html"
+   },
+   {
+    "nombre": "El Mundo: El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+    "url": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html"
+   },
+   {
+    "nombre": "La Vanguardia: El PSOE estudiará recurrir al TC si se eliminan las lenguas cooficiales del Congreso",
+    "url": "https://www.lavanguardia.com/politica/20261224/11716317/psoe-estudia-recurrir-tc-eliminan-lenguas-cooficiales-congreso.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+    "url": "https://www.europapress.es/nacional/noticia-psoe-critica-alvarez-toledo-actuar-buena-marquesa-reducir-asignaciones-partidos-congreso-20261224091407.html"
+   },
+   {
+    "nombre": "El País España: PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
+    "url": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html"
+   },
+   {
+    "nombre": "El Mundo: Álvarez de Toledo promete un giro radical frente a la etapa de Armengol en la Presidencia del Congreso",
+    "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d4721efa05c4b8b459a.html"
+   },
+   {
+    "nombre": "El País España: La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
+    "url": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
+   },
+   {
+    "nombre": "La Vanguardia: Cayetana Álvarez de Toledo, un anticipo de lo que viene",
+    "url": "https://www.lavanguardia.com/politica/20261223/11715991/cayetana-alvarez-toledo-anticipo-viene.html"
+   },
+   {
+    "nombre": "El País España: El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
+    "url": "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html"
+   },
+   {
+    "nombre": "Expansión: Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
+    "url": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html"
+   },
+   {
+    "nombre": "El Mundo: Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
+    "url": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html"
+   },
+   {
+    "nombre": "El País España: Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
+    "url": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Álvarez de Toledo busca regenerar el Congreso ejerciendo con \"independencia\" y con el español como \"lengua común\"",
+    "url": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html"
+   },
+   {
+    "nombre": "El Mundo: Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
+    "url": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html"
+   },
+   {
+    "nombre": "La Vanguardia: Álvarez de Toledo reivindica el uso del español y promete reformar el reglamento del Congreso",
+    "url": "https://www.lavanguardia.com/politica/20261223/11715763/cayetana-alvarez-toledo-promete-regeneracion-reforma-reglamento-congreso.html"
+   },
+   {
+    "nombre": "El Mundo: \"Política perdonavidas de laboratorio\": la guerra abierta de Vox contra Cayetana Álvarez de Toledo antes de los 52 'síes'",
+    "url": "https://www.elmundo.es/espana/2026/12/23/6b2ae02ee4d4d8c2738b459d.html"
+   },
+   {
+    "nombre": "La Vanguardia: Cayetana Álvarez de Toledo, una intelectual de combate para presidir el Congreso",
+    "url": "https://www.lavanguardia.com/politica/20261222/11714978/perfil-cayetana-alvarez-toledo-intelectual-combate-presidir-congreso.html"
+   },
+   {
+    "nombre": "La Vanguardia: El PSOE recibe de uñas a Álvarez de Toledo como presidenta del Congreso: “Ni moderación, ni concordia”",
+    "url": "https://www.lavanguardia.com/politica/20261222/11714981/psoe-recibe-unas-alvarez-toledo-presidenta-congreso-moderacion-concordia.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Rufián ve \"lógico\" el indulto a García Ortiz por la \"salvajada\" de su condena y cree que el PP hará lo mismo con Kitchen",
+    "url": "https://www.europapress.es/nacional/noticia-rufian-ve-logico-indulto-garcia-ortiz-salvajada-condena-cree-pp-hara-mismo-kitchen-20261222104228.html"
+   },
+   {
+    "nombre": "La Vanguardia: La primera reunión de la Mesa del Congreso aborda un recorte de subvenciones a los grupos y cesa al letrado mayor",
+    "url": "https://www.lavanguardia.com/politica/20261223/11715922/primera-reunion-mesa-congreso-aborda-recorte-subvenciones-politicas-cesa-letrado-mayor.html"
+   },
+   {
+    "nombre": "La Vanguardia: Armengol replica a Álvarez de Toledo: “Si la primera promesa es quitar derechos, mal vamos”",
+    "url": "https://www.lavanguardia.com/politica/20261223/11715819/armengol-replica-alvarez-toledo-primera-promesa-quitar-derechos-mal.html"
+   },
+   {
+    "nombre": "El País España: Armengol pide realizar una oposición ejemplar frente al perfil “radical” del PP con Álvarez de Toledo",
+    "url": "https://elpais.com/espana/2026-12-22/armengol-pide-realizar-una-oposicion-ejemplar-frente-al-perfil-radical-del-pp-con-alvarez-de-toledo.html"
+   },
+   {
+    "nombre": "El Mundo: El PSOE y Frente Amplio cargan contra Álvarez de Toledo tildándola de \"derecha radical\", \"clasista\", \"sectaria\" y \"ultra\"",
+    "url": "https://www.elmundo.es/espana/2026/12/22/6b2a7445e4d4d8352d8b4596.html"
+   },
+   {
+    "nombre": "La Vanguardia: Álvarez de Toledo se ciñe al TC y los diputados toman posesión en sus lenguas y con proclamas",
+    "url": "https://www.lavanguardia.com/politica/20261223/11715834/alvarez-toledo-cine-tc-diputados-toman-posesion-lenguas-proclamas.html"
+   },
+   {
+    "nombre": "El País España: Vox pone a Pepa Millán como ‘número dos’ del Congreso y a Carlos H. Quero de portavoz",
+    "url": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html"
+   },
+   {
+    "nombre": "El Mundo: Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz",
+    "url": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html"
+   },
+   {
+    "nombre": "El País España: Asarta, el general de Vox que abrió la sesión con un “¡viva España!\"",
+    "url": "https://elpais.com/espana/2026-12-23/asarta-el-general-en-cuya-espana-no-caben-los-independentistas.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
+    "url": "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html"
+   },
+   {
+    "nombre": "El Mundo: Feijóo aúpa a Cayetana para \"elevar la categoría\" del Congreso y perfila a Gamarra como ministra",
+    "url": "https://www.elmundo.es/espana/2026/12/22/6b2ac915e85ece011a8b4580.html"
+   },
+   {
+    "nombre": "El Mundo: Tijeretazo a los grupos del Congreso: la oposición pierde un tercio de sus ingresos y PP y PSOE ganan dinero",
+    "url": "https://www.elmundo.es/espana/2026/12/27/6b315261fc6c8381698b459d.html"
+   },
+   {
+    "nombre": "La Moncloa: El Gobierno prorroga hasta el 31 de enero el escudo social frente al contexto internacional inflacionista",
+    "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/211226-rueda-prensa-ministros.aspx?qfr=1"
+   },
+   {
+    "nombre": "La Vanguardia: ¿Apruebas el indulto al ex fiscal general del Estado?",
+    "url": "https://www.lavanguardia.com/participacion/debates/20261223/11713665/encuesta-apruebas-indulto-ex-fiscal-general.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: El BOE publica el indulto al ex fiscal general del Estado por razones de \"justicia y equidad\"",
+    "url": "https://www.europapress.es/nacional/noticia-boe-publica-indulto-ex-fiscal-general-estado-razones-justicia-equidad-20261222075454.html"
+   },
+   {
+    "nombre": "El País España: El indulto a García Ortiz dispara la tensión en pleno traspaso de poderes",
+    "url": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html"
+   },
+   {
+    "nombre": "La Vanguardia: Indulto para el ex fiscal general del Estado",
+    "url": "https://www.lavanguardia.com/opinion/20261222/11714354/indulto-ex-fiscal-general.html"
+   },
+   {
+    "nombre": "Expansión: Sánchez salda con el indulto su deuda oculta con su fiscal general del Estado",
+    "url": "https://www.expansion.com/economia/2026/12/22/sanchez-salda-indulto-deuda-oculta-fiscal-general.html"
+   },
+   {
+    "nombre": "El Mundo: Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html"
+   },
+   {
+    "nombre": "El País España: Las asociaciones de fiscales y jueces discrepan sobre el indulto a García Ortiz",
+    "url": "https://elpais.com/espana/2026-12-21/las-asociaciones-de-fiscales-y-jueces-discrepan-sobre-el-indulto-a-garcia-ortiz.html"
+   },
+   {
+    "nombre": "El País España: Feijóo considera que el indulto al ex fiscal general “abunda en el desprecio profundo del Gobierno a la justicia”",
+    "url": "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html"
+   },
+   {
+    "nombre": "El Mundo: Emilio Delgado defiende el indulto a García Ortiz porque a su juicio se le condenó \"sin pruebas\" y tilda de \"festival de hipocresía\" las críticas de PP y Vox",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b29242ee85ece341d8b45c0.html"
+   },
+   {
+    "nombre": "El País España: Las claves del indulto a García Ortiz: ¿Cómo lo argumenta el Gobierno? ¿Lo puede anular el Supremo?",
+    "url": "https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html"
+   },
+   {
+    "nombre": "El Mundo: Moncloa defiende su indulto 'in extremis' al ex fiscal general: \"La Justicia hizo su trabajo y el Gobierno hace uso de su prerrogativa\"",
+    "url": "https://www.elmundo.es/espana/2026/12/21/6b291e2fe85ece646c8b4587.html"
+   },
+   {
+    "nombre": "La Vanguardia: El ex fiscal general García Ortiz recibe el indulto como “una reparación simbólica” a una condena “injusta”",
+    "url": "https://www.lavanguardia.com/politica/20261221/11714001/garcia-ortiz-recibe-indulto-reparacion-simbolica-condena-injusta.html"
+   },
+   {
+    "nombre": "El País España: La Unión Progresista de Fiscales recoge donaciones para pagar los 39.000 euros de costas que el Supremo impuso a García Ortiz",
+    "url": "https://elpais.com/espana/2026-12-23/la-union-progresista-de-ficales-recoge-donaciones-para-pagar-los-39000-euros-de-costas-que-el-supremo-impuso-a-garcia-ortiz.html"
+   },
+   {
+    "nombre": "La Vanguardia: Sánchez lanza un último mensaje al Supremo con un indulto simbólico al exfiscal general",
+    "url": "https://www.lavanguardia.com/politica/20261222/11714337/sanchez-lanza-ultimo-mensaje-supremo-indulto-simbolico-exfiscal-general.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Torres rechaza las críticas del PP por el indulto al exfiscal porque ellos \"indultaron mucho más\"",
+    "url": "https://www.europapress.es/nacional/noticia-torres-rechaza-criticas-pp-indulto-exfiscal-porque-ellos-indultaron-mucho-mas-20261222011052.html"
+   },
+   {
+    "nombre": "Expansión: Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en su último Consejo de Ministros",
+    "url": "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html"
+   },
+   {
+    "nombre": "El Mundo: La fiscal Lastra denuncia ante el Supremo la 'vendetta' de Peramato: \"No se me perdona el papel que jugué en el juicio del fiscal general\"",
+    "url": "https://www.elmundo.es/espana/2026/12/28/6b313e93fc6c83fd638b4572.html"
+   },
+   {
+    "nombre": "Banco de España: La posición de inversión internacional neta deudora continuó en niveles de mínimos históricos y se situó en el -40,1% del PIB en el tercer trimestre de 2026",
+    "url": "https://www.bde.es/wbe/es/noticias-eventos/actualidad-banco-espana/bop-pii-3t2026.html"
+   },
+   {
+    "nombre": "Expansión: La recaudación fiscal crece un 8,7% hasta noviembre y supera los 257.000 millones",
+    "url": "https://www.expansion.com/economia/2026/12/24/recaudacion-fiscal-crece-8-7-noviembre-supera-257-000-millones.html"
+   },
+   {
+    "nombre": "Europa Press Economía: El déficit público se eleva al 0,77 del PIB hasta octubre y el del Estado crece al 2,27% hasta noviembre",
+    "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-deficit-publico-eleva-077-pib-octubre-estado-crece-227-noviembre-20261223140556.html"
+   },
+   {
+    "nombre": "El País Economía: La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+    "url": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html"
+   },
+   {
+    "nombre": "La Vanguardia: La economía crece una décima más de lo previsto en el tercer trimestre, hasta el 0,7%",
+    "url": "https://www.lavanguardia.com/economia/20261223/11715419/economia-crece-decima-mas-previsto-tercer-trimestre-0-7.html"
+   },
+   {
+    "nombre": "El País Economía: El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
+    "url": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html"
+   },
+   {
+    "nombre": "La Vanguardia: El Gobierno prorroga un mes el escudo social y deja en manos de PP y Vox su renovación",
+    "url": "https://www.lavanguardia.com/economia/20261221/11713983/gobierno-prorroga-mes-escudo-social-descuentos-20-centimos-gasoleo.html"
+   },
+   {
+    "nombre": "El País Economía: Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
+    "url": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html"
+   },
+   {
+    "nombre": "Expansión: El PIB crece un 0,7% en el tercer trimestre apoyado por el consumo y en las exportaciones",
+    "url": "https://www.expansion.com/economia/2026/12/23/pib-crece-0-7-tercer-trimestre-apoyado-consumo-exportaciones.html"
+   },
+   {
+    "nombre": "Europa Press Economía: El PIB creció un 0,7% en verano, una décima más de lo esperado, tras acelerarse el gasto público",
+    "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-pib-crecio-07-verano-decima-mas-esperado-acelerarse-gasto-publico-20261223090021.html"
+   },
+   {
+    "nombre": "Europa Press Economía: El Congreso convalida los cuatro decretos previos a las elecciones y el de subida de las pensiones",
+    "url": "https://www.europapress.es/economia/noticia-congreso-convalida-cuatro-decretos-previos-elecciones-subida-pensiones-20261222151924.html"
+   },
+   {
+    "nombre": "El Mundo: La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
+    "url": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html"
+   },
+   {
+    "nombre": "El País Economía: El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
+    "url": "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html"
+   },
+   {
+    "nombre": "Europa Press Economía: El PNV facilitará la convalidación de los decretos en la Diputación Permanente y se abstendrá en los permisos por duelo",
+    "url": "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html"
+   },
+   {
+    "nombre": "Expansión: La Diputación Permanente vota hoy la subida de pensiones, el impuesto a la banca, los nuevos permisos y el paquete fiscal para autónomos",
+    "url": "https://www.expansion.com/economia/2026/12/22/diputacion-permanente-vota-hoy-subida-pensiones-impuesto-banca-nuevos-permisos-paquete-fiscal-autonomos.html"
+   },
+   {
+    "nombre": "Expansión: ¿Hasta cuándo se mantienen los descuentos en la gasolina y diésel?",
+    "url": "https://www.expansion.com/economia/2026/12/28/mantienen-descuentos-gasolina-diesel.html"
+   },
+   {
+    "nombre": "El Mundo: El PSOE exige a Feijóo defender el derecho internacional tras el ataque de EEUU a Cuba: \"¿Dónde se van a situar el PP y Vox?\"",
+    "url": "https://www.elmundo.es/espana/2026/12/28/6b3226ce21efa0ae098b4587.html"
+   },
+   {
+    "nombre": "La Vanguardia: El PSOE exige a Feijóo que se sitúe al lado del “derecho internacional” tras el ataque de Trump a Cuba",
+    "url": "https://www.lavanguardia.com/politica/20261228/11718047/psoe-situa-guerra-izquierda-condena-ataque-trump-cuba.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Mónica García condena el ataque de EEUU contra Cuba, una \"gravísima vulneración\" del derecho internacional",
+    "url": "https://www.europapress.es/nacional/noticia-monica-garcia-condena-ataque-eeuu-contra-cuba-gravisima-vulneracion-derecho-internacional-20261228094625.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Frente Amplio censura el ataque de Trump a Cuba y exige tanto a Feijóo como al Gobierno saliente que lo condenen",
+    "url": "https://www.europapress.es/nacional/noticia-frente-amplio-condena-ataque-cuba-iu-tilda-crimen-guerra-sumar-habla-terrorismo-estado-20261228091700.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Podemos califica de \"criminal\" a Trump tras el ataque a Cuba y exige condenar la \"agresión imperialista\"",
+    "url": "https://www.europapress.es/nacional/noticia-podemos-califica-criminal-trump-ataque-cuba-exige-condenar-agresion-pais-soberano-20261228110248.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: Frente Amplio ve en las amenazas militares de Trump a Cuba \"un nuevo ataque\" a la legalidad internacional",
+    "url": "https://www.europapress.es/nacional/noticia-frente-amplio-ve-amenazas-militares-trump-cuba-nuevo-ataque-legalidad-internacional-20261227144255.html"
+   },
+   {
+    "nombre": "Europa Press Economía: UGT y CCOO condenan el ataque de EEUU a Cuba y piden una \"respuesta diplomática urgente\" de España y la UE",
+    "url": "https://www.europapress.es/economia/laboral-00346/noticia-ugt-ccoo-condenan-ataque-eeuu-cuba-piden-respuesta-diplomatica-urgente-espana-ue-20261228110209.html"
+   },
+   {
+    "nombre": "Europa Press Economía: Air Europa mantiene la ruta La Habana-Madrid pese al ataque de EEUU a Cuba, aunque no descarta ajustes",
+    "url": "https://www.europapress.es/economia/noticia-air-europa-mantiene-ruta-habana-madrid-pese-ataque-estados-unidos-cuba-20261228104507.html"
+   },
+   {
+    "nombre": "La Vanguardia: Cuba responde al ataque de EE.UU: “Exigimos respeto a la soberanía cubana”",
+    "url": "https://www.lavanguardia.com/internacional/20261228/11718016/cuba-responde-ataque-ee-uu-exigimos-respeto-soberania-cubana.html"
+   },
+   {
+    "nombre": "La Vanguardia: Qué se sabe hasta ahora del ataque de Estados Unidos a Cuba",
+    "url": "https://www.lavanguardia.com/internacional/20261228/11717977/que-ataque-estados-unidos-cuba.html"
+   },
+   {
+    "nombre": "Europa Press Economía: El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU A Cuba",
+    "url": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-sube-01-apertura-situa-19546-puntos-ataque-eeuu-cuba-20261228091225.html"
+   },
+   {
+    "nombre": "Europa Press Nacional: El embajador de Cuba en España tilda de \"acción criminal e ilegal\" el ataque anunciado por Trump",
+    "url": "https://www.europapress.es/nacional/noticia-embajador-cuba-espana-tilda-accion-criminal-ilegal-ataque-anunciado-trump-20261228085042.html"
+   }
+  ]
  }
 ]
